@@ -3,6 +3,7 @@
 **Spend It Right** is an end-to-end, multi-agent ML decision system that turns a plain-language marketing goal and INR budget into a risk-calibrated creator spending plan. Built on **197 anonymized YouTube creators** and **11,646 real posts** anchored at a strict temporal cutoff (`T0 = 2026-11-24`), it combines time-series topic forecasting, Split Conformalized Quantile Regression (80% CQR), engagement verification, deterministic conflict resolution, a **HiGHS Mixed-Integer Linear Program (MILP)** budget optimizer, and a **grounded Gemini Co-Pilot** for live conversational pushback.
 
 - **Executive PDF Report:** [`artifacts/reports/Spend_It_Right_Report.pdf`](artifacts/reports/Spend_It_Right_Report.pdf) (5-page technical report generated directly from Phase 3 validation JSON and charts)
+- **Technical Documentation (`docs/`):** [System Architecture](docs/architecture.md) · [ML Methodology & Validation](docs/ml-methodology.md) · [REST API Reference](docs/api-reference.md) · [Architecture Decisions (ADRs)](docs/decisions.md)
 - **Frontend Workspace Docs:** [`frontend/README.md`](frontend/README.md)
 
 ---
@@ -87,7 +88,13 @@ spend-it-right/
 │   ├── tests/test_api.py                   # Offline end-to-end FastAPI pytest suite
 │   ├── Dockerfile                          # Production container image for Render
 │   └── requirements.txt                    # Python runtime & ML dependencies
+├── docs/
+│   ├── api-reference.md                    # Complete /api/v1 REST endpoint and schema reference
+│   ├── architecture.md                     # System topology, conflict matrix & HiGHS MILP formulation
+│   ├── decisions.md                        # Architecture Decision Records (ADRs)
+│   └── ml-methodology.md                   # Pre-T0 causality, Split CQR math, 4-check suite & failure modes
 ├── frontend/
+│   ├── public/favicon.svg                  # Spend It Right brand SVG favicon
 │   ├── src/
 │   │   ├── app/                            # Next.js 16 App Router layout & primary workspace page
 │   │   ├── components/                     # Goal bar, KPI/diff strip, CQR cards, pushback chat, modals, drawer
