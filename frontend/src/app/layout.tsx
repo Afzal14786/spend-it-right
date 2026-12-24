@@ -33,6 +33,15 @@ export const metadata: Metadata = {
   title: "Spend It Right — AI Creator Campaign Budget Co-Pilot",
   description:
     "Multi-agent ML creator campaign planner combining Trend Scout, calibrated 80% CQR Influencer Intel, Campaign Auditor, and HiGHS MILP budget optimization.",
+  icons: {
+    icon: [
+      {
+        url: "/favicon.svg",
+        type: "image/svg+xml",
+      },
+    ],
+    shortcut: "/favicon.svg",
+  },
 };
 
 /** Root layout wrapping every page in the Spend It Right frontend. */
