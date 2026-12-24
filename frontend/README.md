@@ -13,7 +13,8 @@ Interactive decision workspace for **Spend It Right**, an AI-driven creator camp
 
 ```text
 frontend/
-├── public/                 # Static assets
+├── public/
+│   └── favicon.svg         # Spend It Right brand SVG favicon
 ├── src/
 │   ├── app/                # Next.js App Router layout, global styles, and primary workspace page
 │   ├── components/         # Modular UI components (goal bar, KPI/diff strip, creator cards, modals, chat)
@@ -30,10 +31,15 @@ frontend/
 ## Prerequisites
 
 - **Node.js:** v20+ and `npm`
-- **Backend API:** FastAPI service running locally on `http://localhost:8000` (or deployed URL):
+- **Backend API:** FastAPI service on `http://localhost:8000` via either local Python or Docker from the repository root:
+
   ```bash
-  # From the repository root (with Python .venv active)
+  # Option A: Local Python (.venv active)
   uvicorn backend.app.main:app --reload --port 8000
+
+  # Option B: Docker container (built from repository root)
+  docker build -f backend/Dockerfile -t spend-it-right-api .
+  docker run --rm --env-file .env -p 8000:8000 spend-it-right-api
   ```
 
 ## Environment Setup
