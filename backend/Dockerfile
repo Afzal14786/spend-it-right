@@ -1,7 +1,17 @@
-# Build from repository root:
-#   docker build -f backend/Dockerfile -t spend-it-right-api .
-# Run locally:
-#   docker run --env-file .env -p 8000:8000 spend-it-right-api
+# =============================================================================
+# File Purpose:
+#   Production container image for the Spend It Right FastAPI + Multi-Agent ML
+#   backend deployed on Render.
+#
+# Layer:
+#   Deployment & Container Build (Phase 4.5 / 6.4)
+#
+# Build Context:
+#   Built from repository root (`.`) so ml/, backend/, and artifacts/ are all
+#   accessible inside /app:
+#     docker build -f backend/Dockerfile -t spend-it-right-api .
+#     docker run --env-file .env -p 8000:8000 spend-it-right-api
+# =============================================================================
 
 FROM python:3.12-slim
 
@@ -16,7 +26,8 @@ RUN apt-get update \
     && apt-get install -y --no-install-recommends libgomp1 \
     && rm -rf /var/lib/apt/lists/*
 
-COPY requirements.txt .
+# Path is relative to repository root (dockerContext: .)
+COPY backend/requirements.txt ./requirements.txt
 RUN pip install --no-cache-dir -r requirements.txt
 
 COPY ml ./ml
