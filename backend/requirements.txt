@@ -1,0 +1,29 @@
+# Core API & Configuration
+fastapi>=0.115.6
+uvicorn[standard]>=0.34.0
+pydantic>=2.10.5
+pydantic-settings>=2.7.1
+python-dotenv>=1.0.1
+
+# Google APIs (YouTube Data Collection + Gemini Co-Pilot)
+google-api-python-client>=2.160.0
+google-genai>=1.5.0
+
+# ML, Time-Series & Optimization
+numpy>=2.2.0
+pandas>=2.2.3
+scikit-learn>=1.6.1
+lightgbm>=4.5.0
+statsmodels>=0.14.4
+scipy>=1.15.1
+pulp>=2.9.0
+joblib>=1.4.2
+
+# Evaluation Plotting & Reporting
+matplotlib>=3.10.0
+seaborn>=0.13.2
+
+# Code Quality & Testing
+ruff>=0.9.3
+pytest>=8.3.4
+httpx>=0.28.1
