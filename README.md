@@ -189,6 +189,15 @@ npm run dev
 
 - Open **`http://localhost:3000`** in your browser and confirm the top-right badge displays **`API Ready (197 creators)`**.
 
+### 5. Run the Backend with Docker (Optional)
+
+There is no root `docker-compose.yml` yet, so run the FastAPI + ML container directly from the repository root using `backend/Dockerfile` (which respects `.dockerignore` and excludes `data_raw/` and `.env`):
+
+```bash
+docker build -f backend/Dockerfile -t spend-it-right-api .
+docker run --rm --env-file .env -p 8000:8000 spend-it-right-api
+```
+
 ---
 
 ## Reproducing the Offline ML Pipeline & Executive Report
