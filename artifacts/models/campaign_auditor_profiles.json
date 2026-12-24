@@ -1,0 +1,5729 @@
+{
+  "as_of_cutoff_t0": "2026-11-24",
+  "num_creators": 197,
+  "audit_status_counts": {
+    "Needs Check": 23,
+    "Verified Consistent": 164,
+    "Verify Closely": 10
+  },
+  "brand_safety_counts": {
+    "Brand Safe": 192,
+    "Tone Review Recommended": 5
+  },
+  "ethical_framing_note": "Flagged metrics indicate statistical patterns worth verifying before contracting and are not accusations of inauthentic behavior.",
+  "profiles": [
+    {
+      "creator_id": "CR_001",
+      "display_handle": "CampusFlow_01",
+      "niche": "college_productivity",
+      "audit_status": "Needs Check",
+      "trust_score": 53.7,
+      "audit_haircut": 0.8,
+      "anomaly_decision_score": -0.0173,
+      "is_iso_outlier": true,
+      "median_like_rate_pct": 0.0,
+      "median_comment_rate_pct": 0.089,
+      "view_spike_ratio": 5.7,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Like-to-view ratio trails niche peers \u2014 review recent posts to confirm active viewer engagement.",
+        "Engagement rate fluctuates sharply across uploads \u2014 review consistency across recent sponsored vs. organic posts."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.684,
+        "educational_tutorial": 0.018,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "budget_student_friendly"
+      ]
+    },
+    {
+      "creator_id": "CR_002",
+      "display_handle": "CampusFlow_02",
+      "niche": "college_productivity",
+      "audit_status": "Needs Check",
+      "trust_score": 44.6,
+      "audit_haircut": 0.8,
+      "anomaly_decision_score": -0.0577,
+      "is_iso_outlier": true,
+      "median_like_rate_pct": 3.8,
+      "median_comment_rate_pct": 0.93,
+      "view_spike_ratio": 32.22,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Reach is heavily spike-driven (95th-pct views are 32.2x median) \u2014 expect wider outcome swings."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.39,
+        "educational_tutorial": 0.439,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.024,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format",
+        "tutorial_review_focused",
+        "budget_student_friendly"
+      ]
+    },
+    {
+      "creator_id": "CR_003",
+      "display_handle": "CampusFlow_03",
+      "niche": "college_productivity",
+      "audit_status": "Verified Consistent",
+      "trust_score": 87.4,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1337,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 5.25,
+      "median_comment_rate_pct": 0.164,
+      "view_spike_ratio": 2.51,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.182,
+        "educational_tutorial": 0.091,
+        "premium_luxury": 0.018,
+        "promotional_heavy": 0.145,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format",
+        "budget_student_friendly",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_004",
+      "display_handle": "CampusFlow_04",
+      "niche": "college_productivity",
+      "audit_status": "Verified Consistent",
+      "trust_score": 79.9,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 3.17,
+      "median_comment_rate_pct": 0.047,
+      "view_spike_ratio": 4.01,
+      "zero_comment_share_pct": 7.4,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.107,
+        "educational_tutorial": 0.25,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "tutorial_review_focused"
+      ]
+    },
+    {
+      "creator_id": "CR_005",
+      "display_handle": "CampusFlow_05",
+      "niche": "college_productivity",
+      "audit_status": "Verified Consistent",
+      "trust_score": 95.9,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1715,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 3.53,
+      "median_comment_rate_pct": 0.054,
+      "view_spike_ratio": 6.19,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.025,
+        "educational_tutorial": 0.3,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "tutorial_review_focused",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_006",
+      "display_handle": "CampusFlow_06",
+      "niche": "college_productivity",
+      "audit_status": "Verified Consistent",
+      "trust_score": 95.8,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.171,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 3.86,
+      "median_comment_rate_pct": 0.043,
+      "view_spike_ratio": 3.91,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.203,
+        "educational_tutorial": 0.119,
+        "premium_luxury": 0.017,
+        "promotional_heavy": 0.017,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "budget_student_friendly",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_007",
+      "display_handle": "CampusFlow_07",
+      "niche": "college_productivity",
+      "audit_status": "Verified Consistent",
+      "trust_score": 65.1,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0339,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 6.51,
+      "median_comment_rate_pct": 0.175,
+      "view_spike_ratio": 17.08,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Reach is heavily spike-driven (95th-pct views are 17.1x median) \u2014 expect wider outcome swings."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.273,
+        "educational_tutorial": 0.091,
+        "premium_luxury": 0.091,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "budget_student_friendly",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_008",
+      "display_handle": "CampusFlow_08",
+      "niche": "college_productivity",
+      "audit_status": "Verified Consistent",
+      "trust_score": 91.5,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1519,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 4.51,
+      "median_comment_rate_pct": 0.149,
+      "view_spike_ratio": 2.54,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.148,
+        "educational_tutorial": 0.13,
+        "premium_luxury": 0.019,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_009",
+      "display_handle": "CampusFlow_09",
+      "niche": "college_productivity",
+      "audit_status": "Needs Check",
+      "trust_score": 55.1,
+      "audit_haircut": 0.8,
+      "anomaly_decision_score": -0.011,
+      "is_iso_outlier": true,
+      "median_like_rate_pct": 1.52,
+      "median_comment_rate_pct": 0.274,
+      "view_spike_ratio": 4.75,
+      "zero_comment_share_pct": 1.8,
+      "verification_notes": [
+        "Like-to-view ratio trails niche peers \u2014 review recent posts to confirm active viewer engagement.",
+        "Engagement rate fluctuates sharply across uploads \u2014 review consistency across recent sponsored vs. organic posts."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.475,
+        "educational_tutorial": 0.085,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.017,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format",
+        "budget_student_friendly"
+      ]
+    },
+    {
+      "creator_id": "CR_010",
+      "display_handle": "CampusFlow_10",
+      "niche": "college_productivity",
+      "audit_status": "Verified Consistent",
+      "trust_score": 72.0,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0648,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 3.85,
+      "median_comment_rate_pct": 0.206,
+      "view_spike_ratio": 2.33,
+      "zero_comment_share_pct": 11.4,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.073,
+        "educational_tutorial": 0.39,
+        "premium_luxury": 0.049,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "tutorial_review_focused",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_011",
+      "display_handle": "CampusFlow_11",
+      "niche": "college_productivity",
+      "audit_status": "Verified Consistent",
+      "trust_score": 86.6,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.13,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.95,
+      "median_comment_rate_pct": 0.149,
+      "view_spike_ratio": 3.85,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement rate fluctuates sharply across uploads \u2014 review consistency across recent sponsored vs. organic posts."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.208,
+        "educational_tutorial": 0.132,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.189,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format",
+        "budget_student_friendly",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_012",
+      "display_handle": "CampusFlow_12",
+      "niche": "college_productivity",
+      "audit_status": "Verify Closely",
+      "trust_score": 32.9,
+      "audit_haircut": 0.65,
+      "anomaly_decision_score": -0.1101,
+      "is_iso_outlier": true,
+      "median_like_rate_pct": 4.24,
+      "median_comment_rate_pct": 1.667,
+      "view_spike_ratio": 243.39,
+      "zero_comment_share_pct": 10.0,
+      "verification_notes": [
+        "Reach is heavily spike-driven (95th-pct views are 243.4x median) \u2014 expect wider outcome swings.",
+        "Engagement rate fluctuates sharply across uploads \u2014 review consistency across recent sponsored vs. organic posts."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.017,
+        "educational_tutorial": 0.067,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "long_form_deep_dive"
+      ]
+    },
+    {
+      "creator_id": "CR_013",
+      "display_handle": "CampusFlow_13",
+      "niche": "college_productivity",
+      "audit_status": "Verified Consistent",
+      "trust_score": 92.9,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1581,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 3.26,
+      "median_comment_rate_pct": 0.071,
+      "view_spike_ratio": 6.39,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.234,
+        "educational_tutorial": 0.191,
+        "premium_luxury": 0.021,
+        "promotional_heavy": 0.021,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "budget_student_friendly"
+      ]
+    },
+    {
+      "creator_id": "CR_014",
+      "display_handle": "CampusFlow_14",
+      "niche": "college_productivity",
+      "audit_status": "Verified Consistent",
+      "trust_score": 85.0,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1229,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 3.79,
+      "median_comment_rate_pct": 0.33,
+      "view_spike_ratio": 3.63,
+      "zero_comment_share_pct": 9.1,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.065,
+        "educational_tutorial": 0.217,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_015",
+      "display_handle": "CampusFlow_15",
+      "niche": "college_productivity",
+      "audit_status": "Verified Consistent",
+      "trust_score": 93.9,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1627,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.9,
+      "median_comment_rate_pct": 0.028,
+      "view_spike_ratio": 5.07,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_016",
+      "display_handle": "CampusFlow_16",
+      "niche": "college_productivity",
+      "audit_status": "Verified Consistent",
+      "trust_score": 84.8,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1218,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 4.24,
+      "median_comment_rate_pct": 0.041,
+      "view_spike_ratio": 9.16,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.652,
+        "educational_tutorial": 0.37,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.022,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "tutorial_review_focused",
+        "budget_student_friendly"
+      ]
+    },
+    {
+      "creator_id": "CR_017",
+      "display_handle": "CampusFlow_17",
+      "niche": "college_productivity",
+      "audit_status": "Verified Consistent",
+      "trust_score": 77.8,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0907,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 3.39,
+      "median_comment_rate_pct": 0.404,
+      "view_spike_ratio": 2.25,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.214,
+        "educational_tutorial": 0.167,
+        "premium_luxury": 0.024,
+        "promotional_heavy": 0.024,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format",
+        "budget_student_friendly",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_018",
+      "display_handle": "CampusFlow_18",
+      "niche": "college_productivity",
+      "audit_status": "Verify Closely",
+      "trust_score": 32.2,
+      "audit_haircut": 0.65,
+      "anomaly_decision_score": -0.1132,
+      "is_iso_outlier": true,
+      "median_like_rate_pct": 0.0,
+      "median_comment_rate_pct": 0.405,
+      "view_spike_ratio": 9.16,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Like-to-view ratio trails niche peers \u2014 review recent posts to confirm active viewer engagement."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.058,
+        "educational_tutorial": 0.058,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.154,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "long_form_deep_dive"
+      ]
+    },
+    {
+      "creator_id": "CR_019",
+      "display_handle": "CampusFlow_19",
+      "niche": "college_productivity",
+      "audit_status": "Verified Consistent",
+      "trust_score": 87.3,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1333,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.73,
+      "median_comment_rate_pct": 0.307,
+      "view_spike_ratio": 3.31,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.281,
+        "educational_tutorial": 0.175,
+        "premium_luxury": 0.07,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "long_form_deep_dive",
+        "budget_student_friendly",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_020",
+      "display_handle": "CampusFlow_20",
+      "niche": "college_productivity",
+      "audit_status": "Verified Consistent",
+      "trust_score": 91.8,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1532,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 4.04,
+      "median_comment_rate_pct": 0.027,
+      "view_spike_ratio": 4.71,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.392,
+        "educational_tutorial": 0.118,
+        "premium_luxury": 0.02,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "budget_student_friendly",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_021",
+      "display_handle": "CampusFlow_21",
+      "niche": "college_productivity",
+      "audit_status": "Verified Consistent",
+      "trust_score": 80.8,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1039,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 3.79,
+      "median_comment_rate_pct": 0.263,
+      "view_spike_ratio": 2.98,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.113,
+        "educational_tutorial": 0.208,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_022",
+      "display_handle": "CampusFlow_22",
+      "niche": "college_productivity",
+      "audit_status": "Needs Check",
+      "trust_score": 54.4,
+      "audit_haircut": 0.8,
+      "anomaly_decision_score": -0.014,
+      "is_iso_outlier": true,
+      "median_like_rate_pct": 0.0,
+      "median_comment_rate_pct": 0.292,
+      "view_spike_ratio": 4.14,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Like-to-view ratio trails niche peers \u2014 review recent posts to confirm active viewer engagement.",
+        "Engagement rate fluctuates sharply across uploads \u2014 review consistency across recent sponsored vs. organic posts."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.06,
+        "educational_tutorial": 0.08,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.18,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format"
+      ]
+    },
+    {
+      "creator_id": "CR_023",
+      "display_handle": "CampusFlow_23",
+      "niche": "college_productivity",
+      "audit_status": "Verified Consistent",
+      "trust_score": 93.9,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1627,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 4.84,
+      "median_comment_rate_pct": 0.152,
+      "view_spike_ratio": 4.41,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.096,
+        "educational_tutorial": 0.038,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.019,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_024",
+      "display_handle": "CampusFlow_24",
+      "niche": "college_productivity",
+      "audit_status": "Verified Consistent",
+      "trust_score": 84.2,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1192,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.23,
+      "median_comment_rate_pct": 0.077,
+      "view_spike_ratio": 2.61,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.638,
+        "educational_tutorial": 0.106,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.021
+      },
+      "style_tags": [
+        "short_form_first",
+        "budget_student_friendly",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_025",
+      "display_handle": "CampusFlow_25",
+      "niche": "college_productivity",
+      "audit_status": "Verified Consistent",
+      "trust_score": 86.6,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.13,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 5.85,
+      "median_comment_rate_pct": 0.083,
+      "view_spike_ratio": 3.01,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.053,
+        "educational_tutorial": 0.5,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "tutorial_review_focused",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_026",
+      "display_handle": "CampusFlow_26",
+      "niche": "college_productivity",
+      "audit_status": "Verified Consistent",
+      "trust_score": 86.4,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1291,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 3.51,
+      "median_comment_rate_pct": 0.06,
+      "view_spike_ratio": 2.62,
+      "zero_comment_share_pct": 1.8,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.218,
+        "educational_tutorial": 0.091,
+        "premium_luxury": 0.018,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format",
+        "budget_student_friendly",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_027",
+      "display_handle": "CampusFlow_27",
+      "niche": "college_productivity",
+      "audit_status": "Verified Consistent",
+      "trust_score": 95.0,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1676,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 3.68,
+      "median_comment_rate_pct": 0.097,
+      "view_spike_ratio": 3.4,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.1,
+        "educational_tutorial": 0.3,
+        "premium_luxury": 0.1,
+        "promotional_heavy": 0.033,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format",
+        "tutorial_review_focused",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_028",
+      "display_handle": "CampusFlow_28",
+      "niche": "college_productivity",
+      "audit_status": "Verify Closely",
+      "trust_score": 39.0,
+      "audit_haircut": 0.65,
+      "anomaly_decision_score": -0.0828,
+      "is_iso_outlier": true,
+      "median_like_rate_pct": 1.81,
+      "median_comment_rate_pct": 0.042,
+      "view_spike_ratio": 38.27,
+      "zero_comment_share_pct": 18.4,
+      "verification_notes": [
+        "Like-to-view ratio trails niche peers \u2014 review recent posts to confirm active viewer engagement.",
+        "Reach is heavily spike-driven (95th-pct views are 38.3x median) \u2014 expect wider outcome swings.",
+        "Engagement rate fluctuates sharply across uploads \u2014 review consistency across recent sponsored vs. organic posts."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.333,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.02,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "budget_student_friendly"
+      ]
+    },
+    {
+      "creator_id": "CR_029",
+      "display_handle": "CampusFlow_29",
+      "niche": "college_productivity",
+      "audit_status": "Verified Consistent",
+      "trust_score": 80.9,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1046,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 4.8,
+      "median_comment_rate_pct": 0.089,
+      "view_spike_ratio": 2.25,
+      "zero_comment_share_pct": 3.7,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.204,
+        "educational_tutorial": 0.13,
+        "premium_luxury": 0.019,
+        "promotional_heavy": 0.111,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "long_form_deep_dive",
+        "budget_student_friendly",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_030",
+      "display_handle": "CampusFlow_30",
+      "niche": "college_productivity",
+      "audit_status": "Verified Consistent",
+      "trust_score": 86.9,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1313,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.01,
+      "median_comment_rate_pct": 0.08,
+      "view_spike_ratio": 5.15,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Like-to-view ratio trails niche peers \u2014 review recent posts to confirm active viewer engagement."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.218,
+        "educational_tutorial": 0.182,
+        "premium_luxury": 0.018,
+        "promotional_heavy": 0.055,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "budget_student_friendly",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_031",
+      "display_handle": "CampusFlow_31",
+      "niche": "college_productivity",
+      "audit_status": "Verified Consistent",
+      "trust_score": 83.0,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1137,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 6.76,
+      "median_comment_rate_pct": 0.035,
+      "view_spike_ratio": 5.26,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.449,
+        "educational_tutorial": 0.469,
+        "premium_luxury": 0.041,
+        "promotional_heavy": 0.02,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "tutorial_review_focused",
+        "budget_student_friendly",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_032",
+      "display_handle": "CampusFlow_32",
+      "niche": "college_productivity",
+      "audit_status": "Verified Consistent",
+      "trust_score": 96.6,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1747,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 3.48,
+      "median_comment_rate_pct": 0.175,
+      "view_spike_ratio": 4.82,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.019,
+        "educational_tutorial": 0.226,
+        "premium_luxury": 0.019,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_033",
+      "display_handle": "CampusFlow_33",
+      "niche": "college_productivity",
+      "audit_status": "Verified Consistent",
+      "trust_score": 82.4,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1114,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 5.97,
+      "median_comment_rate_pct": 0.035,
+      "view_spike_ratio": 6.13,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.326,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "tutorial_review_focused"
+      ]
+    },
+    {
+      "creator_id": "CR_034",
+      "display_handle": "CampusFlow_34",
+      "niche": "college_productivity",
+      "audit_status": "Verified Consistent",
+      "trust_score": 65.8,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.037,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 3.22,
+      "median_comment_rate_pct": 0.085,
+      "view_spike_ratio": 4.9,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.304,
+        "educational_tutorial": 0.065,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "budget_student_friendly"
+      ]
+    },
+    {
+      "creator_id": "CR_035",
+      "display_handle": "FitForge_01",
+      "niche": "fitness_nutrition",
+      "audit_status": "Verified Consistent",
+      "trust_score": 84.6,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1209,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 0.99,
+      "median_comment_rate_pct": 0.009,
+      "view_spike_ratio": 13.38,
+      "zero_comment_share_pct": 3.4,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.034,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_036",
+      "display_handle": "FitForge_02",
+      "niche": "fitness_nutrition",
+      "audit_status": "Verified Consistent",
+      "trust_score": 89.3,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1422,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.32,
+      "median_comment_rate_pct": 0.03,
+      "view_spike_ratio": 14.7,
+      "zero_comment_share_pct": 15.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.4,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format",
+        "tutorial_review_focused"
+      ]
+    },
+    {
+      "creator_id": "CR_037",
+      "display_handle": "FitForge_03",
+      "niche": "fitness_nutrition",
+      "audit_status": "Verified Consistent",
+      "trust_score": 91.7,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1526,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 4.62,
+      "median_comment_rate_pct": 0.052,
+      "view_spike_ratio": 4.99,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.136,
+        "educational_tutorial": 0.169,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_038",
+      "display_handle": "FitForge_04",
+      "niche": "fitness_nutrition",
+      "audit_status": "Verified Consistent",
+      "trust_score": 87.3,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1329,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 3.14,
+      "median_comment_rate_pct": 0.05,
+      "view_spike_ratio": 3.07,
+      "zero_comment_share_pct": 21.1,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.049,
+        "educational_tutorial": 0.024,
+        "premium_luxury": 0.024,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.024
+      },
+      "style_tags": [
+        "short_form_first",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_039",
+      "display_handle": "FitForge_05",
+      "niche": "fitness_nutrition",
+      "audit_status": "Verified Consistent",
+      "trust_score": 90.8,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1488,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.08,
+      "median_comment_rate_pct": 0.025,
+      "view_spike_ratio": 4.44,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.1,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_040",
+      "display_handle": "FitForge_06",
+      "niche": "fitness_nutrition",
+      "audit_status": "Verified Consistent",
+      "trust_score": 91.9,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1537,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.61,
+      "median_comment_rate_pct": 0.03,
+      "view_spike_ratio": 6.46,
+      "zero_comment_share_pct": 13.5,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_041",
+      "display_handle": "FitForge_07",
+      "niche": "fitness_nutrition",
+      "audit_status": "Verify Closely",
+      "trust_score": 37.7,
+      "audit_haircut": 0.65,
+      "anomaly_decision_score": -0.0885,
+      "is_iso_outlier": true,
+      "median_like_rate_pct": 0.0,
+      "median_comment_rate_pct": 0.141,
+      "view_spike_ratio": 3.77,
+      "zero_comment_share_pct": 18.8,
+      "verification_notes": [
+        "Like-to-view ratio trails niche peers \u2014 review recent posts to confirm active viewer engagement."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.026,
+        "educational_tutorial": 0.237,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format"
+      ]
+    },
+    {
+      "creator_id": "CR_042",
+      "display_handle": "FitForge_08",
+      "niche": "fitness_nutrition",
+      "audit_status": "Verified Consistent",
+      "trust_score": 67.4,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0443,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 6.95,
+      "median_comment_rate_pct": 0.083,
+      "view_spike_ratio": 60.43,
+      "zero_comment_share_pct": 4.1,
+      "verification_notes": [
+        "Reach is heavily spike-driven (95th-pct views are 60.4x median) \u2014 expect wider outcome swings."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.041,
+        "educational_tutorial": 0.184,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_043",
+      "display_handle": "FitForge_09",
+      "niche": "fitness_nutrition",
+      "audit_status": "Verified Consistent",
+      "trust_score": 62.6,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0227,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 4.11,
+      "median_comment_rate_pct": 0.204,
+      "view_spike_ratio": 4.15,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.258,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "tutorial_review_focused",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_044",
+      "display_handle": "FitForge_10",
+      "niche": "fitness_nutrition",
+      "audit_status": "Verified Consistent",
+      "trust_score": 81.6,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1078,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 3.1,
+      "median_comment_rate_pct": 0.027,
+      "view_spike_ratio": 29.87,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.054,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.036,
+        "safety_caution": 0.054
+      },
+      "style_tags": [
+        "mixed_format"
+      ]
+    },
+    {
+      "creator_id": "CR_045",
+      "display_handle": "FitForge_11",
+      "niche": "fitness_nutrition",
+      "audit_status": "Verified Consistent",
+      "trust_score": 87.4,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1335,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 3.67,
+      "median_comment_rate_pct": 0.052,
+      "view_spike_ratio": 15.17,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.037,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.778,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "long_form_deep_dive",
+        "frequent_promotions"
+      ]
+    },
+    {
+      "creator_id": "CR_046",
+      "display_handle": "FitForge_12",
+      "niche": "fitness_nutrition",
+      "audit_status": "Verified Consistent",
+      "trust_score": 88.6,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1388,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 5.1,
+      "median_comment_rate_pct": 0.021,
+      "view_spike_ratio": 8.01,
+      "zero_comment_share_pct": 2.1,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.021,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.021
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_047",
+      "display_handle": "FitForge_13",
+      "niche": "fitness_nutrition",
+      "audit_status": "Verified Consistent",
+      "trust_score": 78.8,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0952,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 3.78,
+      "median_comment_rate_pct": 0.01,
+      "view_spike_ratio": 7.87,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "High likes relative to very few comments compared with niche norms \u2014 verify audience depth before larger spends."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.055,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.036,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_048",
+      "display_handle": "FitForge_14",
+      "niche": "fitness_nutrition",
+      "audit_status": "Verified Consistent",
+      "trust_score": 86.5,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1295,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.86,
+      "median_comment_rate_pct": 0.072,
+      "view_spike_ratio": 6.43,
+      "zero_comment_share_pct": 15.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.133,
+        "educational_tutorial": 0.117,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.1,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_049",
+      "display_handle": "FitForge_15",
+      "niche": "fitness_nutrition",
+      "audit_status": "Needs Check",
+      "trust_score": 57.2,
+      "audit_haircut": 0.8,
+      "anomaly_decision_score": -0.0014,
+      "is_iso_outlier": true,
+      "median_like_rate_pct": 0.67,
+      "median_comment_rate_pct": 0.03,
+      "view_spike_ratio": 38.12,
+      "zero_comment_share_pct": 16.1,
+      "verification_notes": [
+        "Like-to-view ratio trails niche peers \u2014 review recent posts to confirm active viewer engagement.",
+        "Reach is heavily spike-driven (95th-pct views are 38.1x median) \u2014 expect wider outcome swings.",
+        "Engagement rate fluctuates sharply across uploads \u2014 review consistency across recent sponsored vs. organic posts."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.018,
+        "educational_tutorial": 0.125,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.018
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_050",
+      "display_handle": "FitForge_16",
+      "niche": "fitness_nutrition",
+      "audit_status": "Verified Consistent",
+      "trust_score": 90.4,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.147,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.14,
+      "median_comment_rate_pct": 0.021,
+      "view_spike_ratio": 4.48,
+      "zero_comment_share_pct": 4.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.367,
+        "educational_tutorial": 0.483,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "tutorial_review_focused",
+        "budget_student_friendly"
+      ]
+    },
+    {
+      "creator_id": "CR_051",
+      "display_handle": "FitForge_17",
+      "niche": "fitness_nutrition",
+      "audit_status": "Verified Consistent",
+      "trust_score": 84.5,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1205,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.96,
+      "median_comment_rate_pct": 0.053,
+      "view_spike_ratio": 10.47,
+      "zero_comment_share_pct": 23.7,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.067,
+        "educational_tutorial": 0.25,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format",
+        "tutorial_review_focused"
+      ]
+    },
+    {
+      "creator_id": "CR_052",
+      "display_handle": "FitForge_18",
+      "niche": "fitness_nutrition",
+      "audit_status": "Verified Consistent",
+      "trust_score": 87.7,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.135,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.32,
+      "median_comment_rate_pct": 0.049,
+      "view_spike_ratio": 4.03,
+      "zero_comment_share_pct": 20.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.444,
+        "premium_luxury": 0.111,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "long_form_deep_dive",
+        "tutorial_review_focused"
+      ]
+    },
+    {
+      "creator_id": "CR_053",
+      "display_handle": "FitForge_19",
+      "niche": "fitness_nutrition",
+      "audit_status": "Verified Consistent",
+      "trust_score": 91.2,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1507,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.42,
+      "median_comment_rate_pct": 0.019,
+      "view_spike_ratio": 16.4,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.041,
+        "educational_tutorial": 0.204,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.061,
+        "safety_caution": 0.02
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_054",
+      "display_handle": "FitForge_20",
+      "niche": "fitness_nutrition",
+      "audit_status": "Verified Consistent",
+      "trust_score": 88.7,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1396,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.65,
+      "median_comment_rate_pct": 0.056,
+      "view_spike_ratio": 17.67,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.114,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_055",
+      "display_handle": "FitForge_21",
+      "niche": "fitness_nutrition",
+      "audit_status": "Verified Consistent",
+      "trust_score": 65.0,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0335,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 4.02,
+      "median_comment_rate_pct": 0.196,
+      "view_spike_ratio": 6.85,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.028,
+        "educational_tutorial": 0.028,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_056",
+      "display_handle": "FitForge_22",
+      "niche": "fitness_nutrition",
+      "audit_status": "Verified Consistent",
+      "trust_score": 93.8,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1624,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.67,
+      "median_comment_rate_pct": 0.032,
+      "view_spike_ratio": 12.14,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.037,
+        "educational_tutorial": 0.074,
+        "premium_luxury": 0.074,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.019
+      },
+      "style_tags": [
+        "mixed_format"
+      ]
+    },
+    {
+      "creator_id": "CR_057",
+      "display_handle": "FitForge_23",
+      "niche": "fitness_nutrition",
+      "audit_status": "Verified Consistent",
+      "trust_score": 79.8,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0998,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.21,
+      "median_comment_rate_pct": 0.014,
+      "view_spike_ratio": 6.99,
+      "zero_comment_share_pct": 33.3,
+      "verification_notes": [
+        "33% of pre-T0 posts with >1K views have zero comments (comments may be limited or audience mostly passive)."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.048,
+        "educational_tutorial": 0.095,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_058",
+      "display_handle": "FitForge_24",
+      "niche": "fitness_nutrition",
+      "audit_status": "Verified Consistent",
+      "trust_score": 90.1,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1457,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 3.1,
+      "median_comment_rate_pct": 0.019,
+      "view_spike_ratio": 4.02,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "long_form_deep_dive",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_059",
+      "display_handle": "FitForge_25",
+      "niche": "fitness_nutrition",
+      "audit_status": "Verified Consistent",
+      "trust_score": 93.8,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1621,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.88,
+      "median_comment_rate_pct": 0.019,
+      "view_spike_ratio": 6.94,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.018,
+        "educational_tutorial": 0.339,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "tutorial_review_focused"
+      ]
+    },
+    {
+      "creator_id": "CR_060",
+      "display_handle": "FitForge_26",
+      "niche": "fitness_nutrition",
+      "audit_status": "Verified Consistent",
+      "trust_score": 92.7,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1573,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 3.36,
+      "median_comment_rate_pct": 0.029,
+      "view_spike_ratio": 4.3,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.091,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_061",
+      "display_handle": "FitForge_27",
+      "niche": "fitness_nutrition",
+      "audit_status": "Verified Consistent",
+      "trust_score": 80.6,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1032,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.94,
+      "median_comment_rate_pct": 0.102,
+      "view_spike_ratio": 22.22,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.172,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 1.0,
+        "safety_caution": 0.034
+      },
+      "style_tags": [
+        "short_form_first",
+        "frequent_promotions"
+      ]
+    },
+    {
+      "creator_id": "CR_062",
+      "display_handle": "FitForge_28",
+      "niche": "fitness_nutrition",
+      "audit_status": "Needs Check",
+      "trust_score": 56.3,
+      "audit_haircut": 0.8,
+      "anomaly_decision_score": -0.0053,
+      "is_iso_outlier": true,
+      "median_like_rate_pct": 0.7,
+      "median_comment_rate_pct": 0.0,
+      "view_spike_ratio": 13.59,
+      "zero_comment_share_pct": 55.1,
+      "verification_notes": [
+        "Like-to-view ratio trails niche peers \u2014 review recent posts to confirm active viewer engagement.",
+        "High likes relative to very few comments compared with niche norms \u2014 verify audience depth before larger spends.",
+        "55% of pre-T0 posts with >1K views have zero comments (comments may be limited or audience mostly passive)."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.083,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_063",
+      "display_handle": "FitForge_29",
+      "niche": "fitness_nutrition",
+      "audit_status": "Needs Check",
+      "trust_score": 48.9,
+      "audit_haircut": 0.8,
+      "anomaly_decision_score": -0.0385,
+      "is_iso_outlier": true,
+      "median_like_rate_pct": 0.84,
+      "median_comment_rate_pct": 0.0,
+      "view_spike_ratio": 2.58,
+      "zero_comment_share_pct": 22.6,
+      "verification_notes": [
+        "High likes relative to very few comments compared with niche norms \u2014 verify audience depth before larger spends.",
+        "Engagement rate fluctuates sharply across uploads \u2014 review consistency across recent sponsored vs. organic posts."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.153,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_064",
+      "display_handle": "FitForge_30",
+      "niche": "fitness_nutrition",
+      "audit_status": "Needs Check",
+      "trust_score": 72.9,
+      "audit_haircut": 0.8,
+      "anomaly_decision_score": 0.0687,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.24,
+      "median_comment_rate_pct": 0.004,
+      "view_spike_ratio": 3.0,
+      "zero_comment_share_pct": 28.1,
+      "verification_notes": [
+        "High likes relative to very few comments compared with niche norms \u2014 verify audience depth before larger spends.",
+        "28% of pre-T0 posts with >1K views have zero comments (comments may be limited or audience mostly passive)."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.018,
+        "educational_tutorial": 0.368,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "tutorial_review_focused"
+      ]
+    },
+    {
+      "creator_id": "CR_065",
+      "display_handle": "FitForge_31",
+      "niche": "fitness_nutrition",
+      "audit_status": "Verified Consistent",
+      "trust_score": 72.5,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0672,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 4.2,
+      "median_comment_rate_pct": 0.122,
+      "view_spike_ratio": 6.99,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Tone Review Recommended",
+      "tone_scores": {
+        "budget_student": 0.062,
+        "educational_tutorial": 0.104,
+        "premium_luxury": 0.042,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.125
+      },
+      "style_tags": [
+        "long_form_deep_dive"
+      ]
+    },
+    {
+      "creator_id": "CR_066",
+      "display_handle": "FitForge_32",
+      "niche": "fitness_nutrition",
+      "audit_status": "Verified Consistent",
+      "trust_score": 73.6,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0718,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 4.87,
+      "median_comment_rate_pct": 0.128,
+      "view_spike_ratio": 2.42,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Tone Review Recommended",
+      "tone_scores": {
+        "budget_student": 0.021,
+        "educational_tutorial": 0.085,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.404
+      },
+      "style_tags": [
+        "short_form_first",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_067",
+      "display_handle": "FitForge_33",
+      "niche": "fitness_nutrition",
+      "audit_status": "Verified Consistent",
+      "trust_score": 74.8,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0773,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.07,
+      "median_comment_rate_pct": 0.019,
+      "view_spike_ratio": 14.36,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement rate fluctuates sharply across uploads \u2014 review consistency across recent sponsored vs. organic posts."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.028,
+        "educational_tutorial": 0.083,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "long_form_deep_dive"
+      ]
+    },
+    {
+      "creator_id": "CR_068",
+      "display_handle": "FitForge_34",
+      "niche": "fitness_nutrition",
+      "audit_status": "Verified Consistent",
+      "trust_score": 86.3,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1288,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 4.4,
+      "median_comment_rate_pct": 0.054,
+      "view_spike_ratio": 2.88,
+      "zero_comment_share_pct": 2.1,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.021,
+        "educational_tutorial": 0.064,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.043,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_069",
+      "display_handle": "FlavorNest_01",
+      "niche": "food_lifestyle",
+      "audit_status": "Needs Check",
+      "trust_score": 51.2,
+      "audit_haircut": 0.8,
+      "anomaly_decision_score": -0.0283,
+      "is_iso_outlier": true,
+      "median_like_rate_pct": 0.0,
+      "median_comment_rate_pct": 0.018,
+      "view_spike_ratio": 11.42,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Like-to-view ratio trails niche peers \u2014 review recent posts to confirm active viewer engagement.",
+        "Engagement rate fluctuates sharply across uploads \u2014 review consistency across recent sponsored vs. organic posts."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.02,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_070",
+      "display_handle": "FlavorNest_02",
+      "niche": "food_lifestyle",
+      "audit_status": "Verified Consistent",
+      "trust_score": 89.5,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.143,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.65,
+      "median_comment_rate_pct": 0.036,
+      "view_spike_ratio": 10.88,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.14,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.02,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format"
+      ]
+    },
+    {
+      "creator_id": "CR_071",
+      "display_handle": "FlavorNest_03",
+      "niche": "food_lifestyle",
+      "audit_status": "Verified Consistent",
+      "trust_score": 87.4,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1335,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.37,
+      "median_comment_rate_pct": 0.033,
+      "view_spike_ratio": 14.26,
+      "zero_comment_share_pct": 10.7,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.288,
+        "educational_tutorial": 0.017,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "budget_student_friendly"
+      ]
+    },
+    {
+      "creator_id": "CR_072",
+      "display_handle": "FlavorNest_04",
+      "niche": "food_lifestyle",
+      "audit_status": "Verified Consistent",
+      "trust_score": 81.0,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1051,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.84,
+      "median_comment_rate_pct": 0.051,
+      "view_spike_ratio": 63.88,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Reach is heavily spike-driven (95th-pct views are 63.9x median) \u2014 expect wider outcome swings."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.471,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "budget_student_friendly"
+      ]
+    },
+    {
+      "creator_id": "CR_073",
+      "display_handle": "FlavorNest_05",
+      "niche": "food_lifestyle",
+      "audit_status": "Verified Consistent",
+      "trust_score": 90.2,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1459,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 3.7,
+      "median_comment_rate_pct": 0.052,
+      "view_spike_ratio": 15.91,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format"
+      ]
+    },
+    {
+      "creator_id": "CR_074",
+      "display_handle": "FlavorNest_06",
+      "niche": "food_lifestyle",
+      "audit_status": "Needs Check",
+      "trust_score": 53.8,
+      "audit_haircut": 0.8,
+      "anomaly_decision_score": -0.0165,
+      "is_iso_outlier": true,
+      "median_like_rate_pct": 0.0,
+      "median_comment_rate_pct": 0.063,
+      "view_spike_ratio": 4.94,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Like-to-view ratio trails niche peers \u2014 review recent posts to confirm active viewer engagement.",
+        "Engagement rate fluctuates sharply across uploads \u2014 review consistency across recent sponsored vs. organic posts."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.021,
+        "educational_tutorial": 0.021,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_075",
+      "display_handle": "FlavorNest_07",
+      "niche": "food_lifestyle",
+      "audit_status": "Verified Consistent",
+      "trust_score": 74.8,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0772,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.67,
+      "median_comment_rate_pct": 0.088,
+      "view_spike_ratio": 3.04,
+      "zero_comment_share_pct": 16.7,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.051,
+        "educational_tutorial": 0.077,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_076",
+      "display_handle": "FlavorNest_08",
+      "niche": "food_lifestyle",
+      "audit_status": "Verified Consistent",
+      "trust_score": 66.6,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0406,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 0.78,
+      "median_comment_rate_pct": 0.003,
+      "view_spike_ratio": 33.19,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.02,
+        "educational_tutorial": 0.041,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.02
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_077",
+      "display_handle": "FlavorNest_09",
+      "niche": "food_lifestyle",
+      "audit_status": "Verified Consistent",
+      "trust_score": 93.3,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1599,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.52,
+      "median_comment_rate_pct": 0.025,
+      "view_spike_ratio": 16.9,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.023,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format"
+      ]
+    },
+    {
+      "creator_id": "CR_078",
+      "display_handle": "FlavorNest_10",
+      "niche": "food_lifestyle",
+      "audit_status": "Verified Consistent",
+      "trust_score": 92.1,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1545,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.43,
+      "median_comment_rate_pct": 0.048,
+      "view_spike_ratio": 7.89,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.833,
+        "educational_tutorial": 0.111,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "budget_student_friendly",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_079",
+      "display_handle": "FlavorNest_11",
+      "niche": "food_lifestyle",
+      "audit_status": "Needs Check",
+      "trust_score": 47.3,
+      "audit_haircut": 0.8,
+      "anomaly_decision_score": -0.0458,
+      "is_iso_outlier": true,
+      "median_like_rate_pct": 0.0,
+      "median_comment_rate_pct": 0.022,
+      "view_spike_ratio": 3.98,
+      "zero_comment_share_pct": 31.6,
+      "verification_notes": [
+        "Like-to-view ratio trails niche peers \u2014 review recent posts to confirm active viewer engagement.",
+        "32% of pre-T0 posts with >1K views have zero comments (comments may be limited or audience mostly passive).",
+        "Engagement rate fluctuates sharply across uploads \u2014 review consistency across recent sponsored vs. organic posts."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.026,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_080",
+      "display_handle": "FlavorNest_12",
+      "niche": "food_lifestyle",
+      "audit_status": "Verified Consistent",
+      "trust_score": 90.9,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1491,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.05,
+      "median_comment_rate_pct": 0.026,
+      "view_spike_ratio": 26.32,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_081",
+      "display_handle": "FlavorNest_13",
+      "niche": "food_lifestyle",
+      "audit_status": "Verified Consistent",
+      "trust_score": 90.5,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1476,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.18,
+      "median_comment_rate_pct": 0.068,
+      "view_spike_ratio": 5.11,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.033,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_082",
+      "display_handle": "FlavorNest_14",
+      "niche": "food_lifestyle",
+      "audit_status": "Verified Consistent",
+      "trust_score": 94.8,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1666,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.42,
+      "median_comment_rate_pct": 0.015,
+      "view_spike_ratio": 10.91,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_083",
+      "display_handle": "FlavorNest_15",
+      "niche": "food_lifestyle",
+      "audit_status": "Needs Check",
+      "trust_score": 45.7,
+      "audit_haircut": 0.8,
+      "anomaly_decision_score": -0.0526,
+      "is_iso_outlier": true,
+      "median_like_rate_pct": 1.26,
+      "median_comment_rate_pct": 0.0,
+      "view_spike_ratio": 3.87,
+      "zero_comment_share_pct": 57.1,
+      "verification_notes": [
+        "High likes relative to very few comments compared with niche norms \u2014 verify audience depth before larger spends.",
+        "57% of pre-T0 posts with >1K views have zero comments (comments may be limited or audience mostly passive).",
+        "Engagement rate fluctuates sharply across uploads \u2014 review consistency across recent sponsored vs. organic posts."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.021,
+        "educational_tutorial": 0.064,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_084",
+      "display_handle": "FlavorNest_16",
+      "niche": "food_lifestyle",
+      "audit_status": "Verified Consistent",
+      "trust_score": 91.5,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1519,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.84,
+      "median_comment_rate_pct": 0.021,
+      "view_spike_ratio": 15.27,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.158,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_085",
+      "display_handle": "FlavorNest_17",
+      "niche": "food_lifestyle",
+      "audit_status": "Verified Consistent",
+      "trust_score": 92.6,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.157,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.16,
+      "median_comment_rate_pct": 0.01,
+      "view_spike_ratio": 5.08,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.024,
+        "premium_luxury": 0.024,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_086",
+      "display_handle": "FlavorNest_18",
+      "niche": "food_lifestyle",
+      "audit_status": "Needs Check",
+      "trust_score": 54.8,
+      "audit_haircut": 0.8,
+      "anomaly_decision_score": -0.012,
+      "is_iso_outlier": true,
+      "median_like_rate_pct": 0.0,
+      "median_comment_rate_pct": 0.037,
+      "view_spike_ratio": 17.24,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Like-to-view ratio trails niche peers \u2014 review recent posts to confirm active viewer engagement.",
+        "Engagement rate fluctuates sharply across uploads \u2014 review consistency across recent sponsored vs. organic posts."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.02,
+        "educational_tutorial": 0.082,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_087",
+      "display_handle": "FlavorNest_19",
+      "niche": "food_lifestyle",
+      "audit_status": "Verified Consistent",
+      "trust_score": 87.1,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.132,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.79,
+      "median_comment_rate_pct": 0.038,
+      "view_spike_ratio": 4.87,
+      "zero_comment_share_pct": 12.2,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.02,
+        "premium_luxury": 0.02,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_088",
+      "display_handle": "FlavorNest_20",
+      "niche": "food_lifestyle",
+      "audit_status": "Needs Check",
+      "trust_score": 59.8,
+      "audit_haircut": 0.8,
+      "anomaly_decision_score": 0.0103,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.43,
+      "median_comment_rate_pct": 0.0,
+      "view_spike_ratio": 7.3,
+      "zero_comment_share_pct": 52.9,
+      "verification_notes": [
+        "High likes relative to very few comments compared with niche norms \u2014 verify audience depth before larger spends.",
+        "53% of pre-T0 posts with >1K views have zero comments (comments may be limited or audience mostly passive)."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_089",
+      "display_handle": "FlavorNest_21",
+      "niche": "food_lifestyle",
+      "audit_status": "Verify Closely",
+      "trust_score": 41.1,
+      "audit_haircut": 0.65,
+      "anomaly_decision_score": -0.0733,
+      "is_iso_outlier": true,
+      "median_like_rate_pct": 0.0,
+      "median_comment_rate_pct": 0.114,
+      "view_spike_ratio": 2.69,
+      "zero_comment_share_pct": 6.7,
+      "verification_notes": [
+        "Like-to-view ratio trails niche peers \u2014 review recent posts to confirm active viewer engagement."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.044,
+        "educational_tutorial": 0.022,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_090",
+      "display_handle": "FlavorNest_22",
+      "niche": "food_lifestyle",
+      "audit_status": "Verified Consistent",
+      "trust_score": 78.4,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0933,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.67,
+      "median_comment_rate_pct": 0.008,
+      "view_spike_ratio": 21.48,
+      "zero_comment_share_pct": 16.4,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.036,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.018,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_091",
+      "display_handle": "FlavorNest_23",
+      "niche": "food_lifestyle",
+      "audit_status": "Needs Check",
+      "trust_score": 69.9,
+      "audit_haircut": 0.8,
+      "anomaly_decision_score": 0.0555,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 0.59,
+      "median_comment_rate_pct": 0.03,
+      "view_spike_ratio": 7.53,
+      "zero_comment_share_pct": 26.1,
+      "verification_notes": [
+        "26% of pre-T0 posts with >1K views have zero comments (comments may be limited or audience mostly passive).",
+        "Engagement rate fluctuates sharply across uploads \u2014 review consistency across recent sponsored vs. organic posts."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.074,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_092",
+      "display_handle": "FlavorNest_24",
+      "niche": "food_lifestyle",
+      "audit_status": "Verified Consistent",
+      "trust_score": 75.9,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0822,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.58,
+      "median_comment_rate_pct": 0.019,
+      "view_spike_ratio": 40.47,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Reach is heavily spike-driven (95th-pct views are 40.5x median) \u2014 expect wider outcome swings."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.033,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_093",
+      "display_handle": "FlavorNest_25",
+      "niche": "food_lifestyle",
+      "audit_status": "Needs Check",
+      "trust_score": 57.9,
+      "audit_haircut": 0.8,
+      "anomaly_decision_score": 0.0018,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.14,
+      "median_comment_rate_pct": 0.0,
+      "view_spike_ratio": 4.3,
+      "zero_comment_share_pct": 70.4,
+      "verification_notes": [
+        "High likes relative to very few comments compared with niche norms \u2014 verify audience depth before larger spends.",
+        "70% of pre-T0 posts with >1K views have zero comments (comments may be limited or audience mostly passive).",
+        "Engagement rate fluctuates sharply across uploads \u2014 review consistency across recent sponsored vs. organic posts."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.137,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.02,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_094",
+      "display_handle": "FlavorNest_26",
+      "niche": "food_lifestyle",
+      "audit_status": "Verified Consistent",
+      "trust_score": 59.4,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0083,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.62,
+      "median_comment_rate_pct": 0.038,
+      "view_spike_ratio": 2.24,
+      "zero_comment_share_pct": 46.2,
+      "verification_notes": [
+        "46% of pre-T0 posts with >1K views have zero comments (comments may be limited or audience mostly passive)."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_095",
+      "display_handle": "FlavorNest_27",
+      "niche": "food_lifestyle",
+      "audit_status": "Verified Consistent",
+      "trust_score": 90.1,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1455,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.84,
+      "median_comment_rate_pct": 0.032,
+      "view_spike_ratio": 8.38,
+      "zero_comment_share_pct": 22.4,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format"
+      ]
+    },
+    {
+      "creator_id": "CR_096",
+      "display_handle": "FlavorNest_28",
+      "niche": "food_lifestyle",
+      "audit_status": "Verified Consistent",
+      "trust_score": 90.4,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1468,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 3.07,
+      "median_comment_rate_pct": 0.026,
+      "view_spike_ratio": 2.36,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.163,
+        "educational_tutorial": 0.047,
+        "premium_luxury": 0.093,
+        "promotional_heavy": 0.047,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format",
+        "budget_student_friendly",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_097",
+      "display_handle": "FlavorNest_29",
+      "niche": "food_lifestyle",
+      "audit_status": "Verified Consistent",
+      "trust_score": 87.0,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1319,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 3.07,
+      "median_comment_rate_pct": 0.014,
+      "view_spike_ratio": 3.38,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.45,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.05,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format",
+        "budget_student_friendly",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_098",
+      "display_handle": "FlavorNest_30",
+      "niche": "food_lifestyle",
+      "audit_status": "Verified Consistent",
+      "trust_score": 98.0,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1809,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.14,
+      "median_comment_rate_pct": 0.03,
+      "view_spike_ratio": 9.11,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.1,
+        "educational_tutorial": 0.033,
+        "premium_luxury": 0.1,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_099",
+      "display_handle": "FlavorNest_31",
+      "niche": "food_lifestyle",
+      "audit_status": "Verified Consistent",
+      "trust_score": 87.8,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1354,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.74,
+      "median_comment_rate_pct": 0.049,
+      "view_spike_ratio": 3.3,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.105,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.053,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_100",
+      "display_handle": "FlavorNest_32",
+      "niche": "food_lifestyle",
+      "audit_status": "Verified Consistent",
+      "trust_score": 78.4,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0932,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 3.43,
+      "median_comment_rate_pct": 0.067,
+      "view_spike_ratio": 26.88,
+      "zero_comment_share_pct": 2.9,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.206,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "long_form_deep_dive",
+        "premium_leaning",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_101",
+      "display_handle": "FlavorNest_33",
+      "niche": "food_lifestyle",
+      "audit_status": "Verified Consistent",
+      "trust_score": 92.5,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1563,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 3.66,
+      "median_comment_rate_pct": 0.019,
+      "view_spike_ratio": 9.63,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.227,
+        "educational_tutorial": 0.023,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "budget_student_friendly",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_102",
+      "display_handle": "FlavorNest_34",
+      "niche": "food_lifestyle",
+      "audit_status": "Verified Consistent",
+      "trust_score": 81.6,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1075,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 0.81,
+      "median_comment_rate_pct": 0.023,
+      "view_spike_ratio": 4.36,
+      "zero_comment_share_pct": 5.8,
+      "verification_notes": [
+        "Engagement rate fluctuates sharply across uploads \u2014 review consistency across recent sponsored vs. organic posts."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.175,
+        "educational_tutorial": 0.105,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "budget_student_friendly",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_103",
+      "display_handle": "FlavorNest_35",
+      "niche": "food_lifestyle",
+      "audit_status": "Verified Consistent",
+      "trust_score": 89.2,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1415,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 4.14,
+      "median_comment_rate_pct": 0.049,
+      "view_spike_ratio": 5.09,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.893,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "frequent_promotions",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_104",
+      "display_handle": "RupeeWise_01",
+      "niche": "personal_finance",
+      "audit_status": "Verified Consistent",
+      "trust_score": 91.7,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1529,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.71,
+      "median_comment_rate_pct": 0.046,
+      "view_spike_ratio": 5.41,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.288,
+        "educational_tutorial": 0.077,
+        "premium_luxury": 0.077,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "long_form_deep_dive",
+        "budget_student_friendly"
+      ]
+    },
+    {
+      "creator_id": "CR_105",
+      "display_handle": "RupeeWise_02",
+      "niche": "personal_finance",
+      "audit_status": "Verified Consistent",
+      "trust_score": 78.3,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0927,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 5.35,
+      "median_comment_rate_pct": 0.099,
+      "view_spike_ratio": 3.9,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.04,
+        "educational_tutorial": 0.16,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.06
+      },
+      "style_tags": [
+        "mixed_format",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_106",
+      "display_handle": "RupeeWise_03",
+      "niche": "personal_finance",
+      "audit_status": "Verified Consistent",
+      "trust_score": 92.2,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.155,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.11,
+      "median_comment_rate_pct": 0.033,
+      "view_spike_ratio": 17.38,
+      "zero_comment_share_pct": 12.8,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.085,
+        "educational_tutorial": 0.17,
+        "premium_luxury": 0.021,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format"
+      ]
+    },
+    {
+      "creator_id": "CR_107",
+      "display_handle": "RupeeWise_04",
+      "niche": "personal_finance",
+      "audit_status": "Verified Consistent",
+      "trust_score": 79.2,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0968,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 3.99,
+      "median_comment_rate_pct": 0.039,
+      "view_spike_ratio": 2.75,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.037,
+        "educational_tutorial": 0.093,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.111,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format"
+      ]
+    },
+    {
+      "creator_id": "CR_108",
+      "display_handle": "RupeeWise_05",
+      "niche": "personal_finance",
+      "audit_status": "Verified Consistent",
+      "trust_score": 71.5,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0625,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 6.36,
+      "median_comment_rate_pct": 0.028,
+      "view_spike_ratio": 27.81,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Tone Review Recommended",
+      "tone_scores": {
+        "budget_student": 0.15,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.05,
+        "promotional_heavy": 0.083,
+        "safety_caution": 0.083
+      },
+      "style_tags": [
+        "mixed_format",
+        "budget_student_friendly"
+      ]
+    },
+    {
+      "creator_id": "CR_109",
+      "display_handle": "RupeeWise_06",
+      "niche": "personal_finance",
+      "audit_status": "Verified Consistent",
+      "trust_score": 63.5,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0266,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 4.28,
+      "median_comment_rate_pct": 0.316,
+      "view_spike_ratio": 18.16,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.196,
+        "educational_tutorial": 0.536,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.018
+      },
+      "style_tags": [
+        "long_form_deep_dive",
+        "tutorial_review_focused",
+        "budget_student_friendly"
+      ]
+    },
+    {
+      "creator_id": "CR_110",
+      "display_handle": "RupeeWise_07",
+      "niche": "personal_finance",
+      "audit_status": "Verified Consistent",
+      "trust_score": 97.9,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1807,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.49,
+      "median_comment_rate_pct": 0.03,
+      "view_spike_ratio": 12.04,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Tone Review Recommended",
+      "tone_scores": {
+        "budget_student": 0.157,
+        "educational_tutorial": 0.059,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.059,
+        "safety_caution": 0.157
+      },
+      "style_tags": [
+        "mixed_format",
+        "budget_student_friendly"
+      ]
+    },
+    {
+      "creator_id": "CR_111",
+      "display_handle": "RupeeWise_08",
+      "niche": "personal_finance",
+      "audit_status": "Verified Consistent",
+      "trust_score": 86.0,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1272,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.8,
+      "median_comment_rate_pct": 0.063,
+      "view_spike_ratio": 3.18,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.018,
+        "educational_tutorial": 0.93,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "long_form_deep_dive",
+        "tutorial_review_focused"
+      ]
+    },
+    {
+      "creator_id": "CR_112",
+      "display_handle": "RupeeWise_09",
+      "niche": "personal_finance",
+      "audit_status": "Verified Consistent",
+      "trust_score": 75.8,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0818,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.66,
+      "median_comment_rate_pct": 0.081,
+      "view_spike_ratio": 8.31,
+      "zero_comment_share_pct": 23.6,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.055,
+        "educational_tutorial": 0.182,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.218,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format"
+      ]
+    },
+    {
+      "creator_id": "CR_113",
+      "display_handle": "RupeeWise_10",
+      "niche": "personal_finance",
+      "audit_status": "Verified Consistent",
+      "trust_score": 92.9,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1584,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.81,
+      "median_comment_rate_pct": 0.024,
+      "view_spike_ratio": 12.54,
+      "zero_comment_share_pct": 5.9,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.059,
+        "educational_tutorial": 0.059,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.059,
+        "safety_caution": 0.059
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_114",
+      "display_handle": "RupeeWise_11",
+      "niche": "personal_finance",
+      "audit_status": "Needs Check",
+      "trust_score": 64.1,
+      "audit_haircut": 0.8,
+      "anomaly_decision_score": 0.0292,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.78,
+      "median_comment_rate_pct": 0.0,
+      "view_spike_ratio": 11.0,
+      "zero_comment_share_pct": 62.5,
+      "verification_notes": [
+        "High likes relative to very few comments compared with niche norms \u2014 verify audience depth before larger spends.",
+        "62% of pre-T0 posts with >1K views have zero comments (comments may be limited or audience mostly passive)."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.026,
+        "educational_tutorial": 0.026,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_115",
+      "display_handle": "RupeeWise_12",
+      "niche": "personal_finance",
+      "audit_status": "Verified Consistent",
+      "trust_score": 89.8,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1444,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.4,
+      "median_comment_rate_pct": 0.028,
+      "view_spike_ratio": 5.96,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.118,
+        "premium_luxury": 0.029,
+        "promotional_heavy": 0.029,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format"
+      ]
+    },
+    {
+      "creator_id": "CR_116",
+      "display_handle": "RupeeWise_13",
+      "niche": "personal_finance",
+      "audit_status": "Verified Consistent",
+      "trust_score": 85.6,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1257,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.45,
+      "median_comment_rate_pct": 0.131,
+      "view_spike_ratio": 10.29,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.375,
+        "educational_tutorial": 0.25,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "long_form_deep_dive",
+        "tutorial_review_focused",
+        "budget_student_friendly"
+      ]
+    },
+    {
+      "creator_id": "CR_117",
+      "display_handle": "RupeeWise_14",
+      "niche": "personal_finance",
+      "audit_status": "Verified Consistent",
+      "trust_score": 87.3,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1329,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.1,
+      "median_comment_rate_pct": 0.032,
+      "view_spike_ratio": 4.9,
+      "zero_comment_share_pct": 12.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.12,
+        "educational_tutorial": 0.08,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_118",
+      "display_handle": "RupeeWise_15",
+      "niche": "personal_finance",
+      "audit_status": "Verified Consistent",
+      "trust_score": 88.2,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1371,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.99,
+      "median_comment_rate_pct": 0.015,
+      "view_spike_ratio": 12.26,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.048,
+        "educational_tutorial": 0.286,
+        "premium_luxury": 0.19,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format",
+        "tutorial_review_focused",
+        "premium_leaning"
+      ]
+    },
+    {
+      "creator_id": "CR_119",
+      "display_handle": "RupeeWise_16",
+      "niche": "personal_finance",
+      "audit_status": "Needs Check",
+      "trust_score": 44.9,
+      "audit_haircut": 0.8,
+      "anomaly_decision_score": -0.0562,
+      "is_iso_outlier": true,
+      "median_like_rate_pct": 0.0,
+      "median_comment_rate_pct": 0.07,
+      "view_spike_ratio": 52.02,
+      "zero_comment_share_pct": 4.8,
+      "verification_notes": [
+        "Like-to-view ratio trails niche peers \u2014 review recent posts to confirm active viewer engagement.",
+        "Reach is heavily spike-driven (95th-pct views are 52.0x median) \u2014 expect wider outcome swings.",
+        "Engagement rate fluctuates sharply across uploads \u2014 review consistency across recent sponsored vs. organic posts."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.19,
+        "educational_tutorial": 0.238,
+        "premium_luxury": 0.143,
+        "promotional_heavy": 0.143,
+        "safety_caution": 0.048
+      },
+      "style_tags": [
+        "short_form_first",
+        "budget_student_friendly"
+      ]
+    },
+    {
+      "creator_id": "CR_120",
+      "display_handle": "RupeeWise_17",
+      "niche": "personal_finance",
+      "audit_status": "Verify Closely",
+      "trust_score": 44.4,
+      "audit_haircut": 0.65,
+      "anomaly_decision_score": -0.0588,
+      "is_iso_outlier": true,
+      "median_like_rate_pct": 3.71,
+      "median_comment_rate_pct": 0.0,
+      "view_spike_ratio": 1.81,
+      "zero_comment_share_pct": 75.0,
+      "verification_notes": [
+        "High likes relative to very few comments compared with niche norms \u2014 verify audience depth before larger spends.",
+        "75% of pre-T0 posts with >1K views have zero comments (comments may be limited or audience mostly passive).",
+        "Engagement rate fluctuates sharply across uploads \u2014 review consistency across recent sponsored vs. organic posts."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.083,
+        "educational_tutorial": 0.267,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "long_form_deep_dive",
+        "tutorial_review_focused"
+      ]
+    },
+    {
+      "creator_id": "CR_121",
+      "display_handle": "RupeeWise_18",
+      "niche": "personal_finance",
+      "audit_status": "Verified Consistent",
+      "trust_score": 75.0,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0782,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.89,
+      "median_comment_rate_pct": 0.19,
+      "view_spike_ratio": 7.08,
+      "zero_comment_share_pct": 9.1,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Tone Review Recommended",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.714,
+        "premium_luxury": 0.048,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.095
+      },
+      "style_tags": [
+        "long_form_deep_dive",
+        "tutorial_review_focused",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_122",
+      "display_handle": "RupeeWise_19",
+      "niche": "personal_finance",
+      "audit_status": "Verified Consistent",
+      "trust_score": 83.4,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1157,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 4.79,
+      "median_comment_rate_pct": 0.107,
+      "view_spike_ratio": 10.08,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.543,
+        "educational_tutorial": 0.029,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "long_form_deep_dive",
+        "budget_student_friendly"
+      ]
+    },
+    {
+      "creator_id": "CR_123",
+      "display_handle": "RupeeWise_20",
+      "niche": "personal_finance",
+      "audit_status": "Verified Consistent",
+      "trust_score": 90.4,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1468,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.47,
+      "median_comment_rate_pct": 0.088,
+      "view_spike_ratio": 26.4,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.321,
+        "educational_tutorial": 0.143,
+        "premium_luxury": 0.018,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.018
+      },
+      "style_tags": [
+        "mixed_format",
+        "budget_student_friendly"
+      ]
+    },
+    {
+      "creator_id": "CR_124",
+      "display_handle": "RupeeWise_21",
+      "niche": "personal_finance",
+      "audit_status": "Verified Consistent",
+      "trust_score": 93.7,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1617,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.5,
+      "median_comment_rate_pct": 0.057,
+      "view_spike_ratio": 11.23,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.127,
+        "educational_tutorial": 0.2,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.036,
+        "safety_caution": 0.018
+      },
+      "style_tags": [
+        "long_form_deep_dive"
+      ]
+    },
+    {
+      "creator_id": "CR_125",
+      "display_handle": "RupeeWise_22",
+      "niche": "personal_finance",
+      "audit_status": "Verified Consistent",
+      "trust_score": 88.0,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1363,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.26,
+      "median_comment_rate_pct": 0.032,
+      "view_spike_ratio": 11.24,
+      "zero_comment_share_pct": 8.5,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.043,
+        "educational_tutorial": 0.085,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.021,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format"
+      ]
+    },
+    {
+      "creator_id": "CR_126",
+      "display_handle": "RupeeWise_23",
+      "niche": "personal_finance",
+      "audit_status": "Verified Consistent",
+      "trust_score": 92.7,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1573,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.38,
+      "median_comment_rate_pct": 0.081,
+      "view_spike_ratio": 5.59,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.127,
+        "educational_tutorial": 0.091,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.055,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "long_form_deep_dive"
+      ]
+    },
+    {
+      "creator_id": "CR_127",
+      "display_handle": "RupeeWise_24",
+      "niche": "personal_finance",
+      "audit_status": "Verified Consistent",
+      "trust_score": 75.8,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0816,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 3.36,
+      "median_comment_rate_pct": 0.027,
+      "view_spike_ratio": 32.21,
+      "zero_comment_share_pct": 15.8,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.018,
+        "educational_tutorial": 0.105,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.018,
+        "safety_caution": 0.035
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_128",
+      "display_handle": "RupeeWise_25",
+      "niche": "personal_finance",
+      "audit_status": "Needs Check",
+      "trust_score": 49.3,
+      "audit_haircut": 0.8,
+      "anomaly_decision_score": -0.0369,
+      "is_iso_outlier": true,
+      "median_like_rate_pct": 3.08,
+      "median_comment_rate_pct": 0.088,
+      "view_spike_ratio": 13.81,
+      "zero_comment_share_pct": 33.3,
+      "verification_notes": [
+        "33% of pre-T0 posts with >1K views have zero comments (comments may be limited or audience mostly passive).",
+        "Engagement rate fluctuates sharply across uploads \u2014 review consistency across recent sponsored vs. organic posts."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.13,
+        "educational_tutorial": 0.111,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.019,
+        "safety_caution": 0.019
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_129",
+      "display_handle": "RupeeWise_26",
+      "niche": "personal_finance",
+      "audit_status": "Verified Consistent",
+      "trust_score": 88.1,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1368,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 3.6,
+      "median_comment_rate_pct": 0.136,
+      "view_spike_ratio": 7.47,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.263,
+        "educational_tutorial": 0.088,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.105,
+        "safety_caution": 0.018
+      },
+      "style_tags": [
+        "long_form_deep_dive",
+        "budget_student_friendly"
+      ]
+    },
+    {
+      "creator_id": "CR_130",
+      "display_handle": "RupeeWise_27",
+      "niche": "personal_finance",
+      "audit_status": "Verified Consistent",
+      "trust_score": 92.7,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1571,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 3.17,
+      "median_comment_rate_pct": 0.028,
+      "view_spike_ratio": 24.24,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.118,
+        "educational_tutorial": 0.118,
+        "premium_luxury": 0.059,
+        "promotional_heavy": 0.088,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_131",
+      "display_handle": "RupeeWise_28",
+      "niche": "personal_finance",
+      "audit_status": "Verified Consistent",
+      "trust_score": 68.1,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0472,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.04,
+      "median_comment_rate_pct": 0.008,
+      "view_spike_ratio": 23.05,
+      "zero_comment_share_pct": 47.6,
+      "verification_notes": [
+        "48% of pre-T0 posts with >1K views have zero comments (comments may be limited or audience mostly passive)."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.095,
+        "educational_tutorial": 0.19,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.048,
+        "safety_caution": 0.048
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_132",
+      "display_handle": "GlowLab_01",
+      "niche": "skincare_beauty",
+      "audit_status": "Verified Consistent",
+      "trust_score": 95.6,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1703,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.95,
+      "median_comment_rate_pct": 0.016,
+      "view_spike_ratio": 4.77,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.045,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_133",
+      "display_handle": "GlowLab_02",
+      "niche": "skincare_beauty",
+      "audit_status": "Verify Closely",
+      "trust_score": 38.2,
+      "audit_haircut": 0.65,
+      "anomaly_decision_score": -0.0864,
+      "is_iso_outlier": true,
+      "median_like_rate_pct": 0.0,
+      "median_comment_rate_pct": 0.093,
+      "view_spike_ratio": 50.32,
+      "zero_comment_share_pct": 10.0,
+      "verification_notes": [
+        "Like-to-view ratio trails niche peers \u2014 review recent posts to confirm active viewer engagement.",
+        "Engagement rate fluctuates sharply across uploads \u2014 review consistency across recent sponsored vs. organic posts."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.021,
+        "educational_tutorial": 0.25,
+        "premium_luxury": 0.042,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format",
+        "tutorial_review_focused"
+      ]
+    },
+    {
+      "creator_id": "CR_134",
+      "display_handle": "GlowLab_03",
+      "niche": "skincare_beauty",
+      "audit_status": "Verified Consistent",
+      "trust_score": 88.1,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1369,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 3.74,
+      "median_comment_rate_pct": 0.03,
+      "view_spike_ratio": 6.15,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.042,
+        "educational_tutorial": 0.042,
+        "premium_luxury": 0.062,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format"
+      ]
+    },
+    {
+      "creator_id": "CR_135",
+      "display_handle": "GlowLab_04",
+      "niche": "skincare_beauty",
+      "audit_status": "Verified Consistent",
+      "trust_score": 75.9,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.082,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.9,
+      "median_comment_rate_pct": 0.054,
+      "view_spike_ratio": 33.25,
+      "zero_comment_share_pct": 12.3,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.123,
+        "educational_tutorial": 0.632,
+        "premium_luxury": 0.035,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format",
+        "tutorial_review_focused"
+      ]
+    },
+    {
+      "creator_id": "CR_136",
+      "display_handle": "GlowLab_05",
+      "niche": "skincare_beauty",
+      "audit_status": "Verified Consistent",
+      "trust_score": 83.9,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1181,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.27,
+      "median_comment_rate_pct": 0.034,
+      "view_spike_ratio": 41.03,
+      "zero_comment_share_pct": 8.3,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.104,
+        "educational_tutorial": 0.146,
+        "premium_luxury": 0.021,
+        "promotional_heavy": 0.042,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_137",
+      "display_handle": "GlowLab_06",
+      "niche": "skincare_beauty",
+      "audit_status": "Verified Consistent",
+      "trust_score": 94.7,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1661,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.7,
+      "median_comment_rate_pct": 0.025,
+      "view_spike_ratio": 4.74,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.444,
+        "premium_luxury": 0.037,
+        "promotional_heavy": 0.037,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "tutorial_review_focused"
+      ]
+    },
+    {
+      "creator_id": "CR_138",
+      "display_handle": "GlowLab_07",
+      "niche": "skincare_beauty",
+      "audit_status": "Verified Consistent",
+      "trust_score": 71.3,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0616,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.35,
+      "median_comment_rate_pct": 0.121,
+      "view_spike_ratio": 24.89,
+      "zero_comment_share_pct": 12.7,
+      "verification_notes": [
+        "Engagement rate fluctuates sharply across uploads \u2014 review consistency across recent sponsored vs. organic posts."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.034,
+        "educational_tutorial": 0.559,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format",
+        "tutorial_review_focused"
+      ]
+    },
+    {
+      "creator_id": "CR_139",
+      "display_handle": "GlowLab_08",
+      "niche": "skincare_beauty",
+      "audit_status": "Verified Consistent",
+      "trust_score": 76.8,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0861,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.48,
+      "median_comment_rate_pct": 0.03,
+      "view_spike_ratio": 4.23,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format"
+      ]
+    },
+    {
+      "creator_id": "CR_140",
+      "display_handle": "GlowLab_09",
+      "niche": "skincare_beauty",
+      "audit_status": "Verified Consistent",
+      "trust_score": 96.4,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.174,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.6,
+      "median_comment_rate_pct": 0.022,
+      "view_spike_ratio": 5.13,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.029,
+        "educational_tutorial": 0.206,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "long_form_deep_dive"
+      ]
+    },
+    {
+      "creator_id": "CR_141",
+      "display_handle": "GlowLab_10",
+      "niche": "skincare_beauty",
+      "audit_status": "Verified Consistent",
+      "trust_score": 61.1,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0161,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.25,
+      "median_comment_rate_pct": 0.16,
+      "view_spike_ratio": 40.61,
+      "zero_comment_share_pct": 2.1,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.067,
+        "educational_tutorial": 0.467,
+        "premium_luxury": 0.017,
+        "promotional_heavy": 0.117,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "tutorial_review_focused"
+      ]
+    },
+    {
+      "creator_id": "CR_142",
+      "display_handle": "GlowLab_11",
+      "niche": "skincare_beauty",
+      "audit_status": "Verified Consistent",
+      "trust_score": 93.4,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1603,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.85,
+      "median_comment_rate_pct": 0.033,
+      "view_spike_ratio": 4.56,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.154,
+        "educational_tutorial": 0.154,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "budget_student_friendly",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_143",
+      "display_handle": "GlowLab_12",
+      "niche": "skincare_beauty",
+      "audit_status": "Verified Consistent",
+      "trust_score": 82.1,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1099,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.25,
+      "median_comment_rate_pct": 0.066,
+      "view_spike_ratio": 4.2,
+      "zero_comment_share_pct": 1.7,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.017,
+        "educational_tutorial": 0.017,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_144",
+      "display_handle": "GlowLab_13",
+      "niche": "skincare_beauty",
+      "audit_status": "Needs Check",
+      "trust_score": 56.1,
+      "audit_haircut": 0.8,
+      "anomaly_decision_score": -0.0064,
+      "is_iso_outlier": true,
+      "median_like_rate_pct": 0.63,
+      "median_comment_rate_pct": 0.0,
+      "view_spike_ratio": 53.12,
+      "zero_comment_share_pct": 60.0,
+      "verification_notes": [
+        "Like-to-view ratio trails niche peers \u2014 review recent posts to confirm active viewer engagement.",
+        "High likes relative to very few comments compared with niche norms \u2014 verify audience depth before larger spends.",
+        "60% of pre-T0 posts with >1K views have zero comments (comments may be limited or audience mostly passive)."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.022,
+        "educational_tutorial": 0.222,
+        "premium_luxury": 0.022,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_145",
+      "display_handle": "GlowLab_14",
+      "niche": "skincare_beauty",
+      "audit_status": "Verified Consistent",
+      "trust_score": 85.6,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1256,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 3.21,
+      "median_comment_rate_pct": 0.055,
+      "view_spike_ratio": 5.55,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.054,
+        "educational_tutorial": 0.054,
+        "premium_luxury": 0.018,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_146",
+      "display_handle": "GlowLab_15",
+      "niche": "skincare_beauty",
+      "audit_status": "Verified Consistent",
+      "trust_score": 94.6,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1657,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.42,
+      "median_comment_rate_pct": 0.017,
+      "view_spike_ratio": 11.59,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.045,
+        "educational_tutorial": 0.227,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.5,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format",
+        "frequent_promotions"
+      ]
+    },
+    {
+      "creator_id": "CR_147",
+      "display_handle": "GlowLab_16",
+      "niche": "skincare_beauty",
+      "audit_status": "Verified Consistent",
+      "trust_score": 89.8,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1444,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.95,
+      "median_comment_rate_pct": 0.085,
+      "view_spike_ratio": 7.49,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.029,
+        "educational_tutorial": 0.206,
+        "premium_luxury": 0.088,
+        "promotional_heavy": 0.029,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_148",
+      "display_handle": "GlowLab_17",
+      "niche": "skincare_beauty",
+      "audit_status": "Verified Consistent",
+      "trust_score": 94.0,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1632,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.57,
+      "median_comment_rate_pct": 0.012,
+      "view_spike_ratio": 3.9,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.021,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_149",
+      "display_handle": "GlowLab_18",
+      "niche": "skincare_beauty",
+      "audit_status": "Verified Consistent",
+      "trust_score": 87.1,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1321,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.23,
+      "median_comment_rate_pct": 0.08,
+      "view_spike_ratio": 51.5,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.188,
+        "educational_tutorial": 0.125,
+        "premium_luxury": 0.104,
+        "promotional_heavy": 0.146,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format",
+        "budget_student_friendly"
+      ]
+    },
+    {
+      "creator_id": "CR_150",
+      "display_handle": "GlowLab_19",
+      "niche": "skincare_beauty",
+      "audit_status": "Verified Consistent",
+      "trust_score": 84.7,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1217,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.54,
+      "median_comment_rate_pct": 0.104,
+      "view_spike_ratio": 10.98,
+      "zero_comment_share_pct": 7.8,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.333,
+        "educational_tutorial": 0.216,
+        "premium_luxury": 0.078,
+        "promotional_heavy": 0.078,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "budget_student_friendly"
+      ]
+    },
+    {
+      "creator_id": "CR_151",
+      "display_handle": "GlowLab_20",
+      "niche": "skincare_beauty",
+      "audit_status": "Verified Consistent",
+      "trust_score": 95.0,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1676,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.3,
+      "median_comment_rate_pct": 0.038,
+      "view_spike_ratio": 4.21,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.25,
+        "educational_tutorial": 0.286,
+        "premium_luxury": 0.071,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format",
+        "tutorial_review_focused",
+        "budget_student_friendly"
+      ]
+    },
+    {
+      "creator_id": "CR_152",
+      "display_handle": "GlowLab_21",
+      "niche": "skincare_beauty",
+      "audit_status": "Verified Consistent",
+      "trust_score": 59.4,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0083,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.39,
+      "median_comment_rate_pct": 0.176,
+      "view_spike_ratio": 28.48,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement rate fluctuates sharply across uploads \u2014 review consistency across recent sponsored vs. organic posts."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.17,
+        "educational_tutorial": 0.226,
+        "premium_luxury": 0.094,
+        "promotional_heavy": 0.057,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "budget_student_friendly",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_153",
+      "display_handle": "GlowLab_22",
+      "niche": "skincare_beauty",
+      "audit_status": "Verified Consistent",
+      "trust_score": 97.6,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.179,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.1,
+      "median_comment_rate_pct": 0.025,
+      "view_spike_ratio": 8.06,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.05,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_154",
+      "display_handle": "GlowLab_23",
+      "niche": "skincare_beauty",
+      "audit_status": "Verified Consistent",
+      "trust_score": 85.1,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1233,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.77,
+      "median_comment_rate_pct": 0.098,
+      "view_spike_ratio": 13.74,
+      "zero_comment_share_pct": 8.3,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.245,
+        "educational_tutorial": 0.245,
+        "premium_luxury": 0.113,
+        "promotional_heavy": 0.094,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format",
+        "budget_student_friendly",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_155",
+      "display_handle": "GlowLab_24",
+      "niche": "skincare_beauty",
+      "audit_status": "Verify Closely",
+      "trust_score": 40.1,
+      "audit_haircut": 0.65,
+      "anomaly_decision_score": -0.078,
+      "is_iso_outlier": true,
+      "median_like_rate_pct": 0.0,
+      "median_comment_rate_pct": 0.0,
+      "view_spike_ratio": 5.87,
+      "zero_comment_share_pct": 77.1,
+      "verification_notes": [
+        "Like-to-view ratio trails niche peers \u2014 review recent posts to confirm active viewer engagement.",
+        "High likes relative to very few comments compared with niche norms \u2014 verify audience depth before larger spends.",
+        "77% of pre-T0 posts with >1K views have zero comments (comments may be limited or audience mostly passive)."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.085,
+        "educational_tutorial": 0.213,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_156",
+      "display_handle": "GlowLab_25",
+      "niche": "skincare_beauty",
+      "audit_status": "Verified Consistent",
+      "trust_score": 97.7,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1797,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.62,
+      "median_comment_rate_pct": 0.035,
+      "view_spike_ratio": 5.33,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.038,
+        "educational_tutorial": 0.231,
+        "premium_luxury": 0.077,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format"
+      ]
+    },
+    {
+      "creator_id": "CR_157",
+      "display_handle": "GlowLab_26",
+      "niche": "skincare_beauty",
+      "audit_status": "Verified Consistent",
+      "trust_score": 86.5,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1295,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.29,
+      "median_comment_rate_pct": 0.03,
+      "view_spike_ratio": 8.45,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.172,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format"
+      ]
+    },
+    {
+      "creator_id": "CR_158",
+      "display_handle": "GlowLab_27",
+      "niche": "skincare_beauty",
+      "audit_status": "Verified Consistent",
+      "trust_score": 89.9,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1448,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.44,
+      "median_comment_rate_pct": 0.027,
+      "view_spike_ratio": 4.98,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.024,
+        "educational_tutorial": 0.167,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_159",
+      "display_handle": "GlowLab_28",
+      "niche": "skincare_beauty",
+      "audit_status": "Verified Consistent",
+      "trust_score": 93.3,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1601,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.35,
+      "median_comment_rate_pct": 0.014,
+      "view_spike_ratio": 14.24,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.171,
+        "educational_tutorial": 0.114,
+        "premium_luxury": 0.029,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.029
+      },
+      "style_tags": [
+        "short_form_first",
+        "budget_student_friendly"
+      ]
+    },
+    {
+      "creator_id": "CR_160",
+      "display_handle": "GlowLab_29",
+      "niche": "skincare_beauty",
+      "audit_status": "Verified Consistent",
+      "trust_score": 77.5,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0892,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 0.87,
+      "median_comment_rate_pct": 0.084,
+      "view_spike_ratio": 14.1,
+      "zero_comment_share_pct": 6.2,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.125,
+        "educational_tutorial": 0.375,
+        "premium_luxury": 0.143,
+        "promotional_heavy": 0.036,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "tutorial_review_focused"
+      ]
+    },
+    {
+      "creator_id": "CR_161",
+      "display_handle": "GlowLab_30",
+      "niche": "skincare_beauty",
+      "audit_status": "Verified Consistent",
+      "trust_score": 82.0,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1095,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.15,
+      "median_comment_rate_pct": 0.053,
+      "view_spike_ratio": 25.7,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.36,
+        "educational_tutorial": 0.48,
+        "premium_luxury": 0.04,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format",
+        "tutorial_review_focused",
+        "budget_student_friendly"
+      ]
+    },
+    {
+      "creator_id": "CR_162",
+      "display_handle": "GlowLab_31",
+      "niche": "skincare_beauty",
+      "audit_status": "Verified Consistent",
+      "trust_score": 91.4,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1512,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 3.1,
+      "median_comment_rate_pct": 0.067,
+      "view_spike_ratio": 6.94,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.019,
+        "educational_tutorial": 0.115,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_163",
+      "display_handle": "GlowLab_32",
+      "niche": "skincare_beauty",
+      "audit_status": "Verified Consistent",
+      "trust_score": 66.7,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0413,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 0.98,
+      "median_comment_rate_pct": 0.052,
+      "view_spike_ratio": 43.73,
+      "zero_comment_share_pct": 16.2,
+      "verification_notes": [
+        "Engagement rate fluctuates sharply across uploads \u2014 review consistency across recent sponsored vs. organic posts."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.103,
+        "educational_tutorial": 0.051,
+        "premium_luxury": 0.026,
+        "promotional_heavy": 0.077,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_164",
+      "display_handle": "GlowLab_33",
+      "niche": "skincare_beauty",
+      "audit_status": "Verified Consistent",
+      "trust_score": 92.5,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1564,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.82,
+      "median_comment_rate_pct": 0.086,
+      "view_spike_ratio": 6.17,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.071,
+        "educational_tutorial": 0.548,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.357,
+        "safety_caution": 0.024
+      },
+      "style_tags": [
+        "mixed_format",
+        "tutorial_review_focused",
+        "frequent_promotions"
+      ]
+    },
+    {
+      "creator_id": "CR_165",
+      "display_handle": "GlowLab_34",
+      "niche": "skincare_beauty",
+      "audit_status": "Verified Consistent",
+      "trust_score": 80.5,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1026,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 3.81,
+      "median_comment_rate_pct": 0.021,
+      "view_spike_ratio": 10.62,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.02,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.02,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_166",
+      "display_handle": "ByteCraft_01",
+      "niche": "tech_gadgets",
+      "audit_status": "Verified Consistent",
+      "trust_score": 89.5,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.143,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.4,
+      "median_comment_rate_pct": 0.066,
+      "view_spike_ratio": 36.3,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.13,
+        "educational_tutorial": 0.13,
+        "premium_luxury": 0.304,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "long_form_deep_dive",
+        "premium_leaning"
+      ]
+    },
+    {
+      "creator_id": "CR_167",
+      "display_handle": "ByteCraft_02",
+      "niche": "tech_gadgets",
+      "audit_status": "Verified Consistent",
+      "trust_score": 87.5,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1338,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.2,
+      "median_comment_rate_pct": 0.091,
+      "view_spike_ratio": 12.41,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.026,
+        "promotional_heavy": 0.026,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format"
+      ]
+    },
+    {
+      "creator_id": "CR_168",
+      "display_handle": "ByteCraft_03",
+      "niche": "tech_gadgets",
+      "audit_status": "Verified Consistent",
+      "trust_score": 87.8,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1352,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.75,
+      "median_comment_rate_pct": 0.071,
+      "view_spike_ratio": 20.47,
+      "zero_comment_share_pct": 1.9,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.057,
+        "educational_tutorial": 0.057,
+        "premium_luxury": 0.019,
+        "promotional_heavy": 0.038,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format"
+      ]
+    },
+    {
+      "creator_id": "CR_169",
+      "display_handle": "ByteCraft_04",
+      "niche": "tech_gadgets",
+      "audit_status": "Needs Check",
+      "trust_score": 45.2,
+      "audit_haircut": 0.8,
+      "anomaly_decision_score": -0.0551,
+      "is_iso_outlier": true,
+      "median_like_rate_pct": 0.36,
+      "median_comment_rate_pct": 0.0,
+      "view_spike_ratio": 41.33,
+      "zero_comment_share_pct": 41.0,
+      "verification_notes": [
+        "Like-to-view ratio trails niche peers \u2014 review recent posts to confirm active viewer engagement.",
+        "High likes relative to very few comments compared with niche norms \u2014 verify audience depth before larger spends.",
+        "41% of pre-T0 posts with >1K views have zero comments (comments may be limited or audience mostly passive)."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.026,
+        "educational_tutorial": 0.205,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_170",
+      "display_handle": "ByteCraft_05",
+      "niche": "tech_gadgets",
+      "audit_status": "Verify Closely",
+      "trust_score": 30.0,
+      "audit_haircut": 0.65,
+      "anomaly_decision_score": -0.123,
+      "is_iso_outlier": true,
+      "median_like_rate_pct": 0.0,
+      "median_comment_rate_pct": 0.043,
+      "view_spike_ratio": 184.52,
+      "zero_comment_share_pct": 12.0,
+      "verification_notes": [
+        "Like-to-view ratio trails niche peers \u2014 review recent posts to confirm active viewer engagement.",
+        "Reach is heavily spike-driven (95th-pct views are 184.5x median) \u2014 expect wider outcome swings."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.44,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "premium_leaning"
+      ]
+    },
+    {
+      "creator_id": "CR_171",
+      "display_handle": "ByteCraft_06",
+      "niche": "tech_gadgets",
+      "audit_status": "Verified Consistent",
+      "trust_score": 74.6,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0762,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 3.4,
+      "median_comment_rate_pct": 0.031,
+      "view_spike_ratio": 4.58,
+      "zero_comment_share_pct": 4.9,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.317,
+        "educational_tutorial": 0.366,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.268,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format",
+        "tutorial_review_focused",
+        "budget_student_friendly",
+        "frequent_promotions"
+      ]
+    },
+    {
+      "creator_id": "CR_172",
+      "display_handle": "ByteCraft_07",
+      "niche": "tech_gadgets",
+      "audit_status": "Verified Consistent",
+      "trust_score": 73.9,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0732,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.15,
+      "median_comment_rate_pct": 0.111,
+      "view_spike_ratio": 6.12,
+      "zero_comment_share_pct": 8.7,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.087,
+        "educational_tutorial": 0.087,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.13,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format"
+      ]
+    },
+    {
+      "creator_id": "CR_173",
+      "display_handle": "ByteCraft_08",
+      "niche": "tech_gadgets",
+      "audit_status": "Verified Consistent",
+      "trust_score": 64.2,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.03,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 3.07,
+      "median_comment_rate_pct": 0.146,
+      "view_spike_ratio": 29.07,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.043,
+        "educational_tutorial": 0.087,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "long_form_deep_dive",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_174",
+      "display_handle": "ByteCraft_09",
+      "niche": "tech_gadgets",
+      "audit_status": "Verified Consistent",
+      "trust_score": 76.6,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0855,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.17,
+      "median_comment_rate_pct": 0.071,
+      "view_spike_ratio": 26.77,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement rate fluctuates sharply across uploads \u2014 review consistency across recent sponsored vs. organic posts."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.108,
+        "educational_tutorial": 0.189,
+        "premium_luxury": 0.081,
+        "promotional_heavy": 0.027,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format"
+      ]
+    },
+    {
+      "creator_id": "CR_175",
+      "display_handle": "ByteCraft_10",
+      "niche": "tech_gadgets",
+      "audit_status": "Verified Consistent",
+      "trust_score": 87.1,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1322,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.92,
+      "median_comment_rate_pct": 0.068,
+      "view_spike_ratio": 11.39,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.102,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.041,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.02
+      },
+      "style_tags": [
+        "mixed_format"
+      ]
+    },
+    {
+      "creator_id": "CR_176",
+      "display_handle": "ByteCraft_11",
+      "niche": "tech_gadgets",
+      "audit_status": "Verified Consistent",
+      "trust_score": 78.8,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0949,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 0.76,
+      "median_comment_rate_pct": 0.019,
+      "view_spike_ratio": 39.17,
+      "zero_comment_share_pct": 3.8,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_177",
+      "display_handle": "ByteCraft_12",
+      "niche": "tech_gadgets",
+      "audit_status": "Verified Consistent",
+      "trust_score": 78.9,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0955,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.22,
+      "median_comment_rate_pct": 0.083,
+      "view_spike_ratio": 4.19,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement rate fluctuates sharply across uploads \u2014 review consistency across recent sponsored vs. organic posts."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.171,
+        "educational_tutorial": 0.195,
+        "premium_luxury": 0.293,
+        "promotional_heavy": 0.195,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "long_form_deep_dive",
+        "budget_student_friendly",
+        "premium_leaning"
+      ]
+    },
+    {
+      "creator_id": "CR_178",
+      "display_handle": "ByteCraft_13",
+      "niche": "tech_gadgets",
+      "audit_status": "Verified Consistent",
+      "trust_score": 84.4,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1201,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.38,
+      "median_comment_rate_pct": 0.019,
+      "view_spike_ratio": 10.12,
+      "zero_comment_share_pct": 1.9,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.019,
+        "educational_tutorial": 0.019,
+        "premium_luxury": 0.115,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_179",
+      "display_handle": "ByteCraft_14",
+      "niche": "tech_gadgets",
+      "audit_status": "Verified Consistent",
+      "trust_score": 92.0,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.154,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.65,
+      "median_comment_rate_pct": 0.037,
+      "view_spike_ratio": 5.44,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.095,
+        "premium_luxury": 0.357,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "premium_leaning",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_180",
+      "display_handle": "ByteCraft_15",
+      "niche": "tech_gadgets",
+      "audit_status": "Verified Consistent",
+      "trust_score": 74.5,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0761,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.28,
+      "median_comment_rate_pct": 0.162,
+      "view_spike_ratio": 13.88,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.232,
+        "educational_tutorial": 0.143,
+        "premium_luxury": 0.036,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format",
+        "budget_student_friendly"
+      ]
+    },
+    {
+      "creator_id": "CR_181",
+      "display_handle": "ByteCraft_16",
+      "niche": "tech_gadgets",
+      "audit_status": "Verified Consistent",
+      "trust_score": 84.4,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.12,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.3,
+      "median_comment_rate_pct": 0.068,
+      "view_spike_ratio": 4.81,
+      "zero_comment_share_pct": 8.3,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.062,
+        "educational_tutorial": 0.188,
+        "premium_luxury": 0.146,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "long_form_deep_dive"
+      ]
+    },
+    {
+      "creator_id": "CR_182",
+      "display_handle": "ByteCraft_17",
+      "niche": "tech_gadgets",
+      "audit_status": "Needs Check",
+      "trust_score": 47.6,
+      "audit_haircut": 0.8,
+      "anomaly_decision_score": -0.0441,
+      "is_iso_outlier": true,
+      "median_like_rate_pct": 1.51,
+      "median_comment_rate_pct": 0.0,
+      "view_spike_ratio": 4.34,
+      "zero_comment_share_pct": 90.0,
+      "verification_notes": [
+        "High likes relative to very few comments compared with niche norms \u2014 verify audience depth before larger spends.",
+        "90% of pre-T0 posts with >1K views have zero comments (comments may be limited or audience mostly passive)."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_183",
+      "display_handle": "ByteCraft_18",
+      "niche": "tech_gadgets",
+      "audit_status": "Verified Consistent",
+      "trust_score": 82.0,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1095,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 3.72,
+      "median_comment_rate_pct": 0.126,
+      "view_spike_ratio": 14.83,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.1,
+        "educational_tutorial": 0.02,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "long_form_deep_dive"
+      ]
+    },
+    {
+      "creator_id": "CR_184",
+      "display_handle": "ByteCraft_19",
+      "niche": "tech_gadgets",
+      "audit_status": "Verified Consistent",
+      "trust_score": 75.5,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0804,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 4.28,
+      "median_comment_rate_pct": 0.029,
+      "view_spike_ratio": 4.91,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "High likes relative to very few comments compared with niche norms \u2014 verify audience depth before larger spends."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.065,
+        "educational_tutorial": 0.194,
+        "premium_luxury": 0.226,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "premium_leaning"
+      ]
+    },
+    {
+      "creator_id": "CR_185",
+      "display_handle": "ByteCraft_20",
+      "niche": "tech_gadgets",
+      "audit_status": "Verified Consistent",
+      "trust_score": 94.8,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1666,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.94,
+      "median_comment_rate_pct": 0.044,
+      "view_spike_ratio": 4.53,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.037,
+        "educational_tutorial": 0.037,
+        "premium_luxury": 0.148,
+        "promotional_heavy": 0.037,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_186",
+      "display_handle": "ByteCraft_21",
+      "niche": "tech_gadgets",
+      "audit_status": "Verified Consistent",
+      "trust_score": 89.3,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1422,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.53,
+      "median_comment_rate_pct": 0.054,
+      "view_spike_ratio": 4.99,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.216,
+        "educational_tutorial": 0.027,
+        "premium_luxury": 0.108,
+        "promotional_heavy": 0.027,
+        "safety_caution": 0.027
+      },
+      "style_tags": [
+        "long_form_deep_dive",
+        "budget_student_friendly",
+        "steady_audience_reach"
+      ]
+    },
+    {
+      "creator_id": "CR_187",
+      "display_handle": "ByteCraft_22",
+      "niche": "tech_gadgets",
+      "audit_status": "Verified Consistent",
+      "trust_score": 91.7,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1528,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.14,
+      "median_comment_rate_pct": 0.062,
+      "view_spike_ratio": 7.42,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.226,
+        "educational_tutorial": 0.094,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.415,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first",
+        "budget_student_friendly",
+        "frequent_promotions"
+      ]
+    },
+    {
+      "creator_id": "CR_188",
+      "display_handle": "ByteCraft_23",
+      "niche": "tech_gadgets",
+      "audit_status": "Verified Consistent",
+      "trust_score": 90.6,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1477,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 2.86,
+      "median_comment_rate_pct": 0.038,
+      "view_spike_ratio": 18.74,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.123,
+        "educational_tutorial": 0.07,
+        "premium_luxury": 0.175,
+        "promotional_heavy": 0.018,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "long_form_deep_dive",
+        "premium_leaning"
+      ]
+    },
+    {
+      "creator_id": "CR_189",
+      "display_handle": "ByteCraft_24",
+      "niche": "tech_gadgets",
+      "audit_status": "Verified Consistent",
+      "trust_score": 91.9,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1535,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.81,
+      "median_comment_rate_pct": 0.035,
+      "view_spike_ratio": 8.94,
+      "zero_comment_share_pct": 2.2,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.044,
+        "educational_tutorial": 0.111,
+        "premium_luxury": 0.067,
+        "promotional_heavy": 0.022,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "short_form_first"
+      ]
+    },
+    {
+      "creator_id": "CR_190",
+      "display_handle": "ByteCraft_25",
+      "niche": "tech_gadgets",
+      "audit_status": "Verify Closely",
+      "trust_score": 42.5,
+      "audit_haircut": 0.65,
+      "anomaly_decision_score": -0.0671,
+      "is_iso_outlier": true,
+      "median_like_rate_pct": 0.44,
+      "median_comment_rate_pct": 0.02,
+      "view_spike_ratio": 19.98,
+      "zero_comment_share_pct": 15.8,
+      "verification_notes": [
+        "Like-to-view ratio trails niche peers \u2014 review recent posts to confirm active viewer engagement."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.053,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.079,
+        "promotional_heavy": 0.0,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "long_form_deep_dive"
+      ]
+    },
+    {
+      "creator_id": "CR_191",
+      "display_handle": "ByteCraft_26",
+      "niche": "tech_gadgets",
+      "audit_status": "Verified Consistent",
+      "trust_score": 81.4,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1067,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.2,
+      "median_comment_rate_pct": 0.013,
+      "view_spike_ratio": 12.92,
+      "zero_comment_share_pct": 4.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.42,
+        "educational_tutorial": 0.0,
+        "premium_luxury": 0.02,
+        "promotional_heavy": 0.06,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format",
+        "budget_student_friendly"
+      ]
+    },
+    {
+      "creator_id": "CR_192",
+      "display_handle": "ByteCraft_27",
+      "niche": "tech_gadgets",
+      "audit_status": "Verified Consistent",
+      "trust_score": 69.4,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.0533,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.24,
+      "median_comment_rate_pct": 0.031,
+      "view_spike_ratio": 14.33,
+      "zero_comment_share_pct": 19.4,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.095,
+        "educational_tutorial": 0.238,
+        "premium_luxury": 0.143,
+        "promotional_heavy": 0.238,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format"
+      ]
+    },
+    {
+      "creator_id": "CR_193",
+      "display_handle": "ByteCraft_28",
+      "niche": "tech_gadgets",
+      "audit_status": "Needs Check",
+      "trust_score": 53.6,
+      "audit_haircut": 0.8,
+      "anomaly_decision_score": -0.0174,
+      "is_iso_outlier": true,
+      "median_like_rate_pct": 0.46,
+      "median_comment_rate_pct": 0.046,
+      "view_spike_ratio": 2.65,
+      "zero_comment_share_pct": 2.9,
+      "verification_notes": [
+        "Like-to-view ratio trails niche peers \u2014 review recent posts to confirm active viewer engagement.",
+        "Engagement rate fluctuates sharply across uploads \u2014 review consistency across recent sponsored vs. organic posts."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.941,
+        "educational_tutorial": 0.118,
+        "premium_luxury": 0.0,
+        "promotional_heavy": 0.324,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "long_form_deep_dive",
+        "budget_student_friendly",
+        "frequent_promotions"
+      ]
+    },
+    {
+      "creator_id": "CR_194",
+      "display_handle": "ByteCraft_29",
+      "niche": "tech_gadgets",
+      "audit_status": "Verified Consistent",
+      "trust_score": 59.8,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.01,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 0.86,
+      "median_comment_rate_pct": 0.207,
+      "view_spike_ratio": 3.92,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.456,
+        "educational_tutorial": 0.351,
+        "premium_luxury": 0.018,
+        "promotional_heavy": 0.439,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format",
+        "tutorial_review_focused",
+        "budget_student_friendly",
+        "frequent_promotions"
+      ]
+    },
+    {
+      "creator_id": "CR_195",
+      "display_handle": "ByteCraft_30",
+      "niche": "tech_gadgets",
+      "audit_status": "Verified Consistent",
+      "trust_score": 81.7,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1082,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 3.36,
+      "median_comment_rate_pct": 0.137,
+      "view_spike_ratio": 19.89,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.053,
+        "premium_luxury": 0.053,
+        "promotional_heavy": 0.053,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format"
+      ]
+    },
+    {
+      "creator_id": "CR_196",
+      "display_handle": "ByteCraft_31",
+      "niche": "tech_gadgets",
+      "audit_status": "Verified Consistent",
+      "trust_score": 96.8,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1754,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.45,
+      "median_comment_rate_pct": 0.033,
+      "view_spike_ratio": 13.39,
+      "zero_comment_share_pct": 0.0,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.0,
+        "educational_tutorial": 0.108,
+        "premium_luxury": 0.108,
+        "promotional_heavy": 0.027,
+        "safety_caution": 0.0
+      },
+      "style_tags": [
+        "mixed_format"
+      ]
+    },
+    {
+      "creator_id": "CR_197",
+      "display_handle": "ByteCraft_32",
+      "niche": "tech_gadgets",
+      "audit_status": "Verified Consistent",
+      "trust_score": 85.7,
+      "audit_haircut": 1.0,
+      "anomaly_decision_score": 0.1261,
+      "is_iso_outlier": false,
+      "median_like_rate_pct": 1.97,
+      "median_comment_rate_pct": 0.024,
+      "view_spike_ratio": 13.25,
+      "zero_comment_share_pct": 7.5,
+      "verification_notes": [
+        "Engagement ratios, comment depth, and view stability align closely with niche peers across pre-T0 uploads."
+      ],
+      "brand_safety_status": "Brand Safe",
+      "tone_scores": {
+        "budget_student": 0.113,
+        "educational_tutorial": 0.057,
+        "premium_luxury": 0.113,
+        "promotional_heavy": 0.17,
+        "safety_caution": 0.038
+      },
+      "style_tags": [
+        "mixed_format"
+      ]
+    }
+  ]
+}
