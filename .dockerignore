@@ -24,6 +24,9 @@
 .env
 .env.*
 
+# Raw un-anonymized ingestion files (never ship in production container)
+data_raw
+
 # Python virtualenvs & caches
 .venv
 venv
