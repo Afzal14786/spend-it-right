@@ -144,7 +144,7 @@ Create a root `.env` file for the backend (never commit `.env`):
 ```env
 APP_ENV=development
 LOG_LEVEL=INFO
-CORS_ORIGINS=http://localhost:3000,[http://127.0.0.1:3000](http://127.0.0.1:3000)
+CORS_ORIGINS=http://localhost:3000,http://127.0.0.1:3000
 GEMINI_API_KEY=your_gemini_api_key_here
 GEMINI_CHAT_MODEL=gemini-3.5-flash-lite
 LLM_TEMPERATURE=0.2
