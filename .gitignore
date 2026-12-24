@@ -1,0 +1,27 @@
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Privacy & Ethics Guardrail: NEVER commit raw un-anonymized creator data or ID maps
+data_raw/
+*.raw.json
+*id_map*.json
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Frontend (Next.js)
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+*.swp
