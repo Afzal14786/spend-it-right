@@ -1,0 +1,53 @@
+# =============================================================================
+# File Purpose:
+#   Excludes local virtualenvs, secrets, frontend assets, test caches, and
+#   training-only datasets from the Docker build context sent to Render.
+#
+# Layer:
+#   Deployment & Container Hygiene (Phase 6.1)
+#
+# Key Design Decisions / Guardrails:
+#   1. Secret Protection: Never copies .env or local credential files into
+#      container layers.
+#   2. Slim Free-Tier Image: Keeps runtime artifacts (catalog.db, *_bundle.joblib,
+#      validation_report.json) while omitting frontend/node_modules and raw CSVs.
+# =============================================================================
+
+# Version control & editor metadata
+.git
+.gitignore
+.vscode
+.idea
+.DS_Store
+
+# Environment files & local secrets
+.env
+.env.*
+
+# Python virtualenvs & caches
+.venv
+venv
+__pycache__
+*.py[cod]
+.pytest_cache
+.ruff_cache
+.mypy_cache
+
+# Frontend application (deployed separately to Netlify)
+frontend
+netlify.toml
+render.yaml
+
+# Tests, docs & offline report generation scripts
+backend/tests
+scripts
+docs
+*.md
+
+# Training-only artifacts not required by FastAPI at runtime
+artifacts/raw
+artifacts/models/*.csv
+artifacts/models/*.csv.gz
+artifacts/reports/*.png
+artifacts/reports/*.pdf
+artifacts/reports/*.csv
