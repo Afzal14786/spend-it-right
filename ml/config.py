@@ -39,13 +39,14 @@ CATALOG_DB_PATH: Path = ARTIFACTS_DIR / "catalog.db"
 # ---------------------------------------------------------------------------
 # Reproducibility & Temporal Split Cutoffs (UTC ISO Dates)
 # ---------------------------------------------------------------------------
-# Simulated "Today" is 2026-10-01 (T0):
-#   - Train window:       All posts strictly before 2026-08-15
-#   - Calibration window: 2026-08-15 <= published_at < 2026-10-01 (Conformal CQR)
-#   - Future test window: published_at >= 2026-10-01 (Unseen ground truth & backtest)
+# Simulated "Today" is 2026-11-24 (T0), creating a realistic 30-day forward
+# campaign evaluation window (2026-11-24 -> 2026-12-24):
+#   - Train window:       published_at < 2026-11-01
+#   - Calibration window: 2026-11-01 <= published_at < 2026-11-24 (Conformal CQR)
+#   - Future test window: published_at >= 2026-11-24 (Unseen ground truth & backtest)
 RANDOM_SEED: int = 42
-TRAIN_END_DATE: str = "2026-08-15"
-CUTOFF_DATE_T0: str = "2026-10-01"
+TRAIN_END_DATE: str = "2026-11-01"
+CUTOFF_DATE_T0: str = "2026-11-24"
 
 # Minimum/maximum historical posts collected per creator
 MIN_POSTS_PER_CREATOR: int = 12
@@ -97,13 +98,19 @@ DEFAULT_CAMPAIGN_BUDGET_INR: int = 1_000_000  # ₹10,00,000 example from brief
 
 @dataclass(frozen=True)
 class SimulatedPricingConfig:
-    """Parameters for transparent, deterministic simulated creator rates (INR)."""
+    """Parameters for transparent, deterministic simulated creator rates (INR).
 
-    base_fee_inr: float = 12_000.0
-    views_exponent: float = 0.72
-    base_scale_factor: float = 28.0
-    min_price_inr: int = 15_000
-    max_price_inr: int = 500_000
+    Pricing uses a realistic Indian YouTube sponsorship CPM anchored to
+    pre-cutoff median views, plus a modest brand-tier prestige multiplier so
+    macro creators carry realistic agency markups rather than steeper discounts.
+    """
+
+    base_fee_inr: float = 5_000.0
+    base_cpm_inr: float = 1_100.0
+    prestige_reference_views: float = 25_000.0
+    prestige_exponent: float = 0.12
+    min_price_inr: int = 10_000
+    max_price_inr: int = 750_000
     rounding_unit_inr: int = 5_000
     niche_multipliers: tuple[tuple[str, float], ...] = (
         ("personal_finance", 1.35),
