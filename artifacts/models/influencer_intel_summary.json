@@ -1,0 +1,106 @@
+{
+  "as_of_cutoff_t0": "2026-11-24",
+  "target_coverage_level": 0.8,
+  "cqr_offset_log_space": 0.123,
+  "best_iterations": {
+    "q10": 201,
+    "q50": 249,
+    "q90": 62
+  },
+  "calibration_split_coverage": {
+    "raw_80_coverage_pct": 76.55,
+    "calibrated_80_coverage_pct": 80.09
+  },
+  "test_split_metrics": {
+    "influencer_intel_lgbm": {
+      "log_mae": 0.899,
+      "log_rmse": 1.2271,
+      "mdape_pct": 66.15,
+      "spearman_r": 0.8057
+    },
+    "baseline_recent_median": {
+      "log_mae": 0.9488,
+      "log_rmse": 1.2931,
+      "mdape_pct": 68.66,
+      "spearman_r": 0.7794
+    },
+    "baseline_recent_mean": {
+      "log_mae": 1.2646,
+      "log_rmse": 1.658,
+      "mdape_pct": 118.69,
+      "spearman_r": 0.7308
+    },
+    "raw_80_coverage_pct": 73.35,
+    "calibrated_80_coverage_pct": 77.53,
+    "median_interval_width_ratio": 17.44,
+    "pinball_loss": {
+      "q10_raw": 0.2267,
+      "q50": 0.4495,
+      "q90_raw": 0.2391,
+      "q10_cqr": 0.2161,
+      "q90_cqr": 0.2439
+    }
+  },
+  "top_15_features": [
+    {
+      "feature": "creator_format_smoothed_lift",
+      "split_importance": 217
+    },
+    {
+      "feature": "duration_seconds_log",
+      "split_importance": 191
+    },
+    {
+      "feature": "topic_code",
+      "split_importance": 183
+    },
+    {
+      "feature": "creator_last3_mean_lift",
+      "split_importance": 127
+    },
+    {
+      "feature": "duration_ratio_to_creator_median",
+      "split_importance": 126
+    },
+    {
+      "feature": "days_since_prev_post_log",
+      "split_importance": 104
+    },
+    {
+      "feature": "text_svd_06",
+      "split_importance": 99
+    },
+    {
+      "feature": "creator_topic_smoothed_lift",
+      "split_importance": 98
+    },
+    {
+      "feature": "creator_last1_lift",
+      "split_importance": 89
+    },
+    {
+      "feature": "title_upper_ratio",
+      "split_importance": 87
+    },
+    {
+      "feature": "creator_log_median_20",
+      "split_importance": 82
+    },
+    {
+      "feature": "creator_prior_like_rate",
+      "split_importance": 81
+    },
+    {
+      "feature": "creator_momentum_5_vs_20",
+      "split_importance": 79
+    },
+    {
+      "feature": "creator_format_share",
+      "split_importance": 76
+    },
+    {
+      "feature": "creator_prior_comment_rate",
+      "split_importance": 75
+    }
+  ]
+}
