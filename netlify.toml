@@ -1,0 +1,11 @@
+# Netlify deployment configuration for the Spend It Right Next.js frontend.
+# Set NEXT_PUBLIC_API_BASE_URL in Netlify Site Settings -> Environment Variables
+# to your deployed Render backend URL (without a trailing slash).
+
+[build]
+  base = "frontend"
+  command = "npm run build"
+  publish = ".next"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
