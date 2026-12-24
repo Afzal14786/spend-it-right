@@ -1,0 +1,45 @@
+# =============================================================================
+# File Purpose:
+#   Render Infrastructure-as-Code Blueprint for deploying the Spend It Right
+#   FastAPI + Multi-Agent ML backend service on Render's free tier.
+#
+# Layer:
+#   Deployment & Cloud Infrastructure (Phase 6.1)
+#
+# Inputs & Outputs:
+#   Inputs:
+#     - backend/Dockerfile (built from repository root context)
+#     - Secret env vars (GEMINI_API_KEY, CORS_ORIGINS) supplied in Render UI
+#   Outputs:
+#     - Containerized FastAPI web service exposing /health and /api/v1/*
+#
+# Key Design Decisions / Guardrails:
+#   1. Zero Committed Secrets: Sensitive variables use `sync: false` so keys
+#      are injected strictly via the Render dashboard.
+#   2. Lifespan-Safe Health Probe: Points Render to `/health`, which confirms
+#      catalog.db and all 3 trained joblib bundles are loaded before routing.
+# =============================================================================
+
+services:
+  - type: web
+    name: spend-it-right-api
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: LOG_LEVEL
+        value: INFO
+      - key: GEMINI_CHAT_MODEL
+        value: gemini-3.5-flash-lite
+      - key: LLM_TEMPERATURE
+        value: "0.2"
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: CORS_ORIGINS
+        sync: false
