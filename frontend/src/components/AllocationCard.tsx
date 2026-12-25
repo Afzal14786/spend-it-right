@@ -2,431 +2,378 @@
 
 /**
  * Module Purpose:
- *   Displays a single booked creator inside the campaign spending plan with
- *   unified evidence from all three specialist ML agents (Trend Scout,
- *   Influencer Intel 80% CQR interval, Campaign Auditor), explicit inter-agent
- *   conflict resolution badges, and one-click Inspect / Exclude actions.
+ *   Colleague-first creator recommendation card for an allocated creator.
+ *   Leads with a plain-English verdict ("why_selected" + uncertainty note),
+ *   a log-scaled 80% CQR reach range bar, quiet 6px status dots, and any
+ *   settled inter-agent conflict cap. Full 3-agent telemetry stays neatly
+ *   tucked inside an expandable drawer so managers see one clear answer first.
  *
  * Layer:
- *   Frontend UI Component — Creator Allocation Decision Card (Phase 5.2)
- *
- * Inputs & Outputs:
- *   Inputs:
- *     - allocation: CreatorAllocationCard payload from the HiGHS MILP solver
- *     - maxPlanHighViews: largest high-bound reach across booked creators for
- *       log-proportional visual bar scaling
- *     - onInspectCreator / onExcludeCreator: interactive decision callbacks
- *   Outputs:
- *     - Interactive creator card emitting inspect or exclude actions.
- *
- * Key Design Decisions / Guardrails:
- *   1. Log-Scaled 80% Uncertainty Bar: Because YouTube views span orders of
- *      magnitude, scaling markers via log1p prevents viral upper tails from
- *      crushing the low and median points into an unreadable sliver.
- *   2. Explicit Conflict Visibility: Never hides inter-agent disagreements;
- *      renders severity-coded resolution banners directly on the creator card.
- *   3. Neutral Audit Framing: Displays Campaign Auditor flags as verification
- *      checks rather than accusations of inauthentic behavior.
+ *   Frontend UI Component — Creator Recommendation Card
  */
 
 import { useState } from "react";
 import {
   AlertTriangle,
-  Ban,
+  ArrowUpRight,
   ChevronDown,
-  ChevronUp,
-  Eye,
-  Minus,
-  ShieldAlert,
-  ShieldCheck,
-  TrendingDown,
-  TrendingUp,
+  ChevronRight,
+  Pin,
+  X,
 } from "lucide-react";
 
-import {
-  formatInr,
-  formatNiche,
-  formatSignedPercent,
-  formatViewsCompact,
-} from "@/lib/format";
-import type {
-  AgentConflictDetail,
-  CreatorAllocationCard as CreatorAllocationItem,
-} from "@/types/api";
+import { formatInr, formatNiche, formatViewsCompact } from "@/lib/format";
+import type { CreatorAllocationCard } from "@/types/api";
 
 /** Props accepted by AllocationCard. */
 export interface AllocationCardProps {
-  allocation: CreatorAllocationItem;
-  maxPlanHighViews: number;
+  allocation: CreatorAllocationCard;
+  maxPlanHighViews?: number;
+  isLocked?: boolean;
   onInspectCreator: (displayHandle: string) => void;
   onExcludeCreator: (displayHandle: string) => void;
   isBusy?: boolean;
 }
 
-/** Return badge colors and icon for Trend Scout status. */
-function getTrendBadgeStyle(status: string): {
-  classes: string;
-  icon: "up" | "down" | "flat";
-} {
-  if (status === "Rising") {
-    return {
-      classes: "bg-emerald-50 text-emerald-700 ring-emerald-200",
-      icon: "up",
-    };
-  }
-  if (status === "Peaking") {
-    return {
-      classes: "bg-amber-50 text-amber-800 ring-amber-200",
-      icon: "flat",
-    };
-  }
-  if (status === "Declining") {
-    return {
-      classes: "bg-rose-50 text-rose-700 ring-rose-200",
-      icon: "down",
-    };
-  }
-  return {
-    classes: "bg-slate-100 text-slate-700 ring-slate-200",
-    icon: "flat",
-  };
+/** Map a positive view count onto a [0, 100] log-scaled horizontal axis. */
+function toLogPercent(value: number, maxScale: number): number {
+  const safeMax = Math.max(maxScale, 10);
+  const safeVal = Math.max(value, 1);
+  const ratio = Math.log10(safeVal + 1) / Math.log10(safeMax + 1);
+  return Math.max(0, Math.min(100, ratio * 100));
 }
 
-/** Return badge colors for Campaign Auditor verification status. */
-function getAuditBadgeClasses(auditStatus: string): string {
-  if (auditStatus === "Verified Consistent") {
-    return "bg-emerald-50 text-emerald-700 ring-emerald-200";
-  }
-  if (auditStatus === "Verify Closely") {
-    return "bg-rose-50 text-rose-700 ring-rose-200";
-  }
-  return "bg-amber-50 text-amber-800 ring-amber-200";
+/** Quiet 6px status dot color for Trend Scout status. */
+function getTrendDotClass(status: string): string {
+  if (status === "Rising") return "bg-emerald-600";
+  if (status === "Declining") return "bg-rose-600";
+  if (status === "Peaking") return "bg-amber-600";
+  return "bg-[#8A8882]";
 }
 
-/** Return styling classes for an explicit inter-agent conflict alert box. */
-function getConflictSeverityClasses(
-  severity: AgentConflictDetail["severity"],
-): string {
-  if (severity === "critical") {
-    return "border-rose-200 bg-rose-50/70 text-rose-900";
-  }
-  if (severity === "warning") {
-    return "border-amber-200 bg-amber-50/70 text-amber-900";
-  }
-  return "border-sky-200 bg-sky-50/70 text-sky-900";
+/** Quiet 6px status dot color for Influencer Intel confidence. */
+function getConfidenceDotClass(label: string): string {
+  if (label === "High") return "bg-teal-700";
+  if (label === "Moderate") return "bg-[#575652]";
+  return "bg-amber-600";
+}
+
+/** Format content format cleanly for inline metadata. */
+function formatContentType(raw: string): string {
+  if (raw === "short") return "Shorts";
+  if (raw === "long_form") return "Long-form";
+  return raw;
 }
 
 /**
- * Compute log-scaled horizontal percentages (0..100) for the 80% CQR reach bar
- * so low, median, and high markers remain legible across heavy-tailed creators.
- */
-function computeReachBarGeometry(
-  low: number,
-  med: number,
-  high: number,
-  maxHigh: number,
-): { lowPct: number; medPct: number; highPct: number } {
-  const safeMax = Math.max(Math.log1p(Math.max(maxHigh, high, 1000)), 1);
-  const rawLow = (Math.log1p(Math.max(low, 1)) / safeMax) * 100;
-  const rawMed = (Math.log1p(Math.max(med, 1)) / safeMax) * 100;
-  const rawHigh = (Math.log1p(Math.max(high, 1)) / safeMax) * 100;
-
-  const lowPct = Math.min(92, Math.max(2, rawLow));
-  const highPct = Math.min(99, Math.max(lowPct + 4, rawHigh));
-  const medPct = Math.min(highPct - 1, Math.max(lowPct + 1, rawMed));
-  return { lowPct, medPct, highPct };
-}
-
-/**
- * Renders a unified 3-agent decision card for one creator in the active plan.
+ * Renders a single creator recommendation card with collapsible 3-agent telemetry.
  */
 export function AllocationCard({
   allocation,
   maxPlanHighViews,
+  isLocked = false,
   onInspectCreator,
   onExcludeCreator,
   isBusy = false,
 }: AllocationCardProps) {
-  const [showDetails, setShowDetails] = useState<boolean>(false);
+  const [showEvidence, setShowEvidence] = useState<boolean>(false);
 
-  const {
-    trend_signal: trend,
-    intel_signal: intel,
-    auditor_signal: auditor,
-    conflicts,
-  } = allocation;
+  const { trend_signal, intel_signal, auditor_signal, conflicts } = allocation;
+  const isVerified = auditor_signal.audit_status === "Verified Consistent";
 
-  const trendStyle = getTrendBadgeStyle(trend.status);
-  const auditClasses = getAuditBadgeClasses(auditor.audit_status);
-  const { lowPct, medPct, highPct } = computeReachBarGeometry(
-    allocation.expected_views_low,
-    allocation.expected_views_med,
+  // Compute log-scaled 80% CQR interval geometry
+  const scaleCeiling = Math.max(
+    maxPlanHighViews ?? allocation.expected_views_high * 1.15,
     allocation.expected_views_high,
-    maxPlanHighViews,
+    1_000,
   );
+  const lowPct = toLogPercent(allocation.expected_views_low, scaleCeiling);
+  const medPct = toLogPercent(allocation.expected_views_med, scaleCeiling);
+  const highPct = toLogPercent(allocation.expected_views_high, scaleCeiling);
+  const bandWidthPct = Math.max(highPct - lowPct, 4);
+
+  const liftPrefix = intel_signal.expected_lift_vs_usual_pct > 0 ? "+" : "";
+  const growthPrefix = trend_signal.forecast_growth_pct > 0 ? "+" : "";
 
   return (
-    <article className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition hover:border-slate-300">
-      {/* Header Row: Identity, Role, Spend & Quick Actions */}
-      <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
-        <div className="space-y-1">
-          <div className="flex flex-wrap items-center gap-2">
-            <h3 className="text-base font-bold text-slate-900">
-              {allocation.display_handle}
-            </h3>
-            <span className="rounded-full bg-blue-50 px-2.5 py-0.5 text-[11px] font-semibold text-blue-700 ring-1 ring-blue-200">
-              {allocation.role_label}
-            </span>
-            <span className="rounded-full bg-slate-100 px-2 py-0.5 text-[11px] font-medium text-slate-600">
-              {formatNiche(allocation.niche)} &bull; {allocation.creator_tier}
-            </span>
-          </div>
-          <p className="text-xs text-slate-600">{allocation.why_selected}</p>
-        </div>
-
-        {/* Simulated Spend & Post Allocation Summary */}
-        <div className="flex shrink-0 items-center justify-between gap-4 rounded-xl border border-slate-100 bg-slate-50 px-3.5 py-2 sm:flex-col sm:items-end sm:gap-0.5">
-          <div className="flex items-baseline gap-1.5">
-            <span className="text-lg font-bold text-slate-900">
-              {formatInr(allocation.total_spend_inr)}
-            </span>
-            <span className="text-[11px] font-medium text-slate-500">
-              ({allocation.budget_share_pct.toFixed(1)}%)
-            </span>
-          </div>
-          <div className="text-[11px] text-slate-500">
-            {allocation.posts_booked} post
-            {allocation.posts_booked > 1 ? "s" : ""} &times;{" "}
-            {formatInr(allocation.price_per_post_inr)} sim. &bull; ₹
-            {allocation.effective_cpv_1k_inr.toFixed(0)}/1K
-          </div>
-        </div>
-      </div>
-
-      {/* Calibrated 80% CQR Reach Interval Bar */}
-      <div className="mt-3.5 rounded-xl border border-slate-100 bg-slate-50/70 p-3">
-        <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
-          <span className="font-semibold text-slate-700">
-            Expected Campaign Reach (80% CQR Band)
-          </span>
-          <span className="font-semibold text-slate-900">
-            {formatViewsCompact(allocation.expected_views_low)} &ndash;{" "}
-            <span className="text-blue-700">
-              {formatViewsCompact(allocation.expected_views_med)} med
-            </span>{" "}
-            &ndash; {formatViewsCompact(allocation.expected_views_high)}
-          </span>
-        </div>
-
-        <div className="relative mt-2.5 h-2.5 w-full rounded-full bg-slate-200/80">
-          {/* Shaded 10th-to-90th percentile calibrated reach band */}
-          <div
-            className="absolute top-0 h-full rounded-full bg-blue-500/30 ring-1 ring-blue-400/50"
-            style={{
-              left: `${lowPct}%`,
-              width: `${Math.max(4, highPct - lowPct)}%`,
-            }}
-          />
-          {/* Median point marker */}
-          <div
-            className="absolute top-1/2 h-3.5 w-3.5 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-white bg-blue-600 shadow"
-            style={{ left: `${medPct}%` }}
-            title={`Median expected reach: ${formatViewsCompact(allocation.expected_views_med)}`}
-          />
-        </div>
-
-        <div className="mt-2 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-500">
-          <span>
-            Confidence:{" "}
-            <strong className="text-slate-700">{intel.confidence_label}</strong>{" "}
-            &mdash; {intel.uncertainty_note}
-          </span>
-          <span>
-            Lift vs. usual:{" "}
-            <strong
-              className={
-                intel.expected_lift_vs_usual_pct >= 0
-                  ? "text-emerald-700"
-                  : "text-rose-700"
-              }
-            >
-              {formatSignedPercent(intel.expected_lift_vs_usual_pct)}
-            </strong>
-          </span>
-        </div>
-      </div>
-
-      {/* 3-Agent Evidence Grid */}
-      <div className="mt-3 grid grid-cols-1 gap-2.5 md:grid-cols-3">
-        {/* Agent 1: Trend Scout */}
-        <div className="rounded-xl border border-slate-100 p-2.5">
-          <div className="flex items-center justify-between gap-1">
-            <span className="text-[11px] font-semibold uppercase tracking-wide text-slate-400">
-              Trend Scout
-            </span>
-            <span
-              className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-semibold ring-1 ${trendStyle.classes}`}
-            >
-              {trendStyle.icon === "up" && <TrendingUp className="h-3 w-3" />}
-              {trendStyle.icon === "down" && (
-                <TrendingDown className="h-3 w-3" />
-              )}
-              {trendStyle.icon === "flat" && <Minus className="h-3 w-3" />}
-              {trend.status}
-            </span>
-          </div>
-          <p
-            className="mt-1 truncate text-xs font-semibold text-slate-800"
-            title={trend.topic_label}
-          >
-            {trend.topic_label}
-          </p>
-          <p className="mt-0.5 text-[11px] text-slate-500">
-            4-wk forecast {formatSignedPercent(trend.forecast_growth_pct)} (
-            {trend.trend_multiplier.toFixed(2)}x)
-          </p>
-        </div>
-
-        {/* Agent 2: Influencer Intel */}
-        <div className="rounded-xl border border-slate-100 p-2.5">
-          <div className="flex items-center justify-between gap-1">
-            <span className="text-[11px] font-semibold uppercase tracking-wide text-slate-400">
-              Influencer Intel
-            </span>
-            <span className="rounded-full bg-slate-100 px-2 py-0.5 text-[11px] font-semibold text-slate-700">
-              {allocation.dominant_format}
-            </span>
-          </div>
-          <p className="mt-1 text-xs font-semibold text-slate-800">
-            {formatViewsCompact(intel.pred_views_med)} / post predicted
-          </p>
-          <p className="mt-0.5 text-[11px] text-slate-500">
-            Usual med: {formatViewsCompact(intel.baseline_median_views)} &bull;{" "}
-            {intel.topic_sample_count} topic posts
-          </p>
-        </div>
-
-        {/* Agent 3: Campaign Auditor */}
-        <div className="rounded-xl border border-slate-100 p-2.5">
-          <div className="flex items-center justify-between gap-1">
-            <span className="text-[11px] font-semibold uppercase tracking-wide text-slate-400">
-              Campaign Auditor
-            </span>
-            <span
-              className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-semibold ring-1 ${auditClasses}`}
-            >
-              {auditor.audit_status === "Verified Consistent" ? (
-                <ShieldCheck className="h-3 w-3" />
-              ) : (
-                <ShieldAlert className="h-3 w-3" />
-              )}
-              {auditor.audit_status}
-            </span>
-          </div>
-          <p className="mt-1 text-xs font-semibold text-slate-800">
-            Brand Fit {auditor.brand_fit_score.toFixed(0)}/100 &bull; Trust{" "}
-            {auditor.trust_score.toFixed(0)}/100
-          </p>
-          <p
-            className="mt-0.5 truncate text-[11px] text-slate-500"
-            title={auditor.verification_notes[0]}
-          >
-            {auditor.verification_notes[0]}
-          </p>
-        </div>
-      </div>
-
-      {/* Explicit Inter-Agent Conflict Resolution Badges */}
-      {conflicts.length > 0 && (
-        <div className="mt-3 space-y-2">
-          {conflicts.map((conflict) => (
-            <div
-              key={`${allocation.creator_id}-${conflict.conflict_type}`}
-              className={`rounded-xl border px-3 py-2 text-xs ${getConflictSeverityClasses(conflict.severity)}`}
-            >
-              <div className="flex flex-wrap items-center gap-1.5 font-semibold">
-                <AlertTriangle className="h-3.5 w-3.5 shrink-0" />
-                <span>
-                  Agent Conflict ({conflict.agents_involved.join(" vs. ")})
+    <article className="rounded-xl border border-[#E5E5E0] bg-white transition hover:border-[#D4D4CD]">
+      <div className="space-y-3.5 p-4 sm:p-5">
+        {/* Header Row: Creator Identity + Spend Summary */}
+        <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
+          <div className="min-w-0">
+            <div className="flex flex-wrap items-center gap-2">
+              <button
+                type="button"
+                onClick={() => onInspectCreator(allocation.display_handle)}
+                className="truncate text-[15px] font-semibold tracking-tight text-[#141413] transition hover:text-teal-700"
+              >
+                {allocation.display_handle}
+              </button>
+              <span className="rounded-md bg-[#F1F1EE] px-2 py-0.5 text-[11px] font-medium text-[#575652]">
+                {allocation.role_label}
+              </span>
+              {isLocked && (
+                <span className="inline-flex items-center gap-1 rounded-md border border-teal-700/25 bg-teal-50/70 px-1.5 py-0.5 text-[11px] font-medium text-teal-800">
+                  <Pin className="h-3 w-3" strokeWidth={1.75} />
+                  Locked
                 </span>
-              </div>
-              <p className="mt-0.5 text-[11px] opacity-90">
-                {conflict.summary}
-              </p>
-              <p className="mt-1 text-[11px] font-semibold">
-                Resolution: {conflict.resolution_policy}
-              </p>
+              )}
             </div>
-          ))}
+            <p className="mt-0.5 text-xs text-[#8A8882]">
+              {formatNiche(allocation.niche)} &middot; {allocation.creator_tier}{" "}
+              &middot; {formatContentType(allocation.dominant_format)}
+            </p>
+          </div>
+
+          <div className="flex items-baseline justify-between border-t border-[#E5E5E0] pt-2 sm:block sm:shrink-0 sm:border-t-0 sm:pt-0 sm:text-right">
+            <div className="num-tabular font-mono text-sm font-semibold text-[#141413]">
+              {allocation.posts_booked}{" "}
+              {allocation.posts_booked === 1 ? "post" : "posts"} &middot;{" "}
+              {formatInr(allocation.total_spend_inr)}
+            </div>
+            <div className="num-tabular mt-0.5 font-mono text-[11px] text-[#8A8882]">
+              {allocation.budget_share_pct.toFixed(1)}% share &middot; ₹
+              {allocation.effective_cpv_1k_inr.toFixed(0)}/1K
+              {allocation.is_price_simulated ? " (sim)" : ""}
+            </div>
+          </div>
         </div>
-      )}
 
-      {/* Expandable Evidence Details & Action Bar */}
-      <div className="mt-3 flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 pt-2.5">
-        <button
-          type="button"
-          onClick={() => setShowDetails((prev) => !prev)}
-          className="inline-flex items-center gap-1 text-xs font-medium text-slate-500 transition hover:text-slate-800"
-        >
-          {showDetails ? (
-            <>
-              <ChevronUp className="h-3.5 w-3.5" />
-              Hide agent notes
-            </>
-          ) : (
-            <>
-              <ChevronDown className="h-3.5 w-3.5" />
-              Show full agent notes
-            </>
-          )}
-        </button>
+        {/* Colleague-Style Plain-English Recommendation */}
+        <div className="border-l-2 border-[#E5E5E0] pl-3">
+          <p className="text-[13px] leading-relaxed text-[#141413]">
+            {allocation.why_selected}
+          </p>
+          <p className="mt-1 text-xs leading-relaxed text-[#575652]">
+            {intel_signal.uncertainty_note}
+          </p>
+        </div>
 
-        <div className="flex items-center gap-2">
+        {/* Minimalist 80% Calibrated Reach Range Bar */}
+        <div className="space-y-1.5">
+          <div className="flex flex-wrap items-baseline justify-between gap-2 text-xs">
+            <span className="text-[11px] font-medium uppercase tracking-wider text-[#8A8882]">
+              80% Calibrated Reach ({allocation.posts_booked}{" "}
+              {allocation.posts_booked === 1 ? "post" : "posts"})
+            </span>
+            <span className="num-tabular font-mono text-xs text-[#141413]">
+              <strong className="font-semibold text-teal-700">
+                {formatViewsCompact(allocation.expected_views_med)}
+              </strong>{" "}
+              <span className="text-[#8A8882]">
+                ({formatViewsCompact(allocation.expected_views_low)}&ndash;
+                {formatViewsCompact(allocation.expected_views_high)})
+              </span>
+            </span>
+          </div>
+
+          <div
+            className="relative h-2 w-full overflow-hidden rounded-full bg-[#F1F1EE]"
+            aria-label={`80% calibrated reach from ${formatViewsCompact(allocation.expected_views_low)} to ${formatViewsCompact(allocation.expected_views_high)} with median ${formatViewsCompact(allocation.expected_views_med)}`}
+          >
+            {/* 80% Interval Band */}
+            <div
+              className="absolute top-0 h-full rounded-full bg-teal-700/25 ring-1 ring-inset ring-teal-700/35"
+              style={{
+                left: `${lowPct}%`,
+                width: `${Math.min(bandWidthPct, 100 - lowPct)}%`,
+              }}
+            />
+            {/* Median Marker Pip */}
+            <div
+              className="absolute top-0 h-full w-1 -translate-x-1/2 rounded-full bg-[#141413]"
+              style={{ left: `${medPct}%` }}
+            />
+          </div>
+        </div>
+
+        {/* Quiet Status Dot Row (No Pastel Pill Clutter) */}
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 text-xs text-[#575652]">
+          <span className="inline-flex items-center gap-1.5">
+            <span
+              className={`h-1.5 w-1.5 rounded-full ${getTrendDotClass(trend_signal.status)}`}
+            />
+            <span>
+              {trend_signal.status}{" "}
+              <span className="num-tabular font-mono text-[11px] text-[#8A8882]">
+                ({growthPrefix}
+                {trend_signal.forecast_growth_pct.toFixed(0)}%)
+              </span>
+            </span>
+          </span>
+
+          <span className="inline-flex items-center gap-1.5">
+            <span
+              className={`h-1.5 w-1.5 rounded-full ${getConfidenceDotClass(intel_signal.confidence_label)}`}
+            />
+            <span>
+              {intel_signal.confidence_label} conf{" "}
+              <span className="num-tabular font-mono text-[11px] text-[#8A8882]">
+                ({liftPrefix}
+                {intel_signal.expected_lift_vs_usual_pct.toFixed(0)}% vs usual)
+              </span>
+            </span>
+          </span>
+
+          <span className="inline-flex items-center gap-1.5">
+            <span
+              className={`h-1.5 w-1.5 rounded-full ${
+                isVerified ? "bg-emerald-600" : "bg-amber-600"
+              }`}
+            />
+            <span>
+              {auditor_signal.audit_status} &middot;{" "}
+              <span className="num-tabular font-mono text-[11px] text-[#8A8882]">
+                Fit {auditor_signal.brand_fit_score.toFixed(0)}/100
+              </span>
+            </span>
+          </span>
+        </div>
+
+        {/* Compact Settled Conflict Strip (Visible whenever agents disagreed) */}
+        {conflicts.length > 0 && (
+          <div className="rounded-lg border border-amber-700/20 bg-amber-50/50 px-3 py-2 text-xs text-[#575652]">
+            <div className="flex items-start gap-2">
+              <AlertTriangle
+                className="mt-0.5 h-3.5 w-3.5 shrink-0 text-amber-700"
+                strokeWidth={1.75}
+              />
+              <div className="space-y-0.5 leading-snug">
+                <span className="font-medium text-[#141413]">
+                  Disagreement settled ({conflicts.length}):
+                </span>{" "}
+                {conflicts[0].resolution_policy}
+              </div>
+            </div>
+          </div>
+        )}
+
+        {/* Footer Actions: Expand 3-Agent Evidence + Quiet Ghost Controls */}
+        <div className="flex flex-wrap items-center justify-between gap-2 border-t border-[#E5E5E0] pt-3">
           <button
             type="button"
-            disabled={isBusy}
-            onClick={() => onInspectCreator(allocation.display_handle)}
-            className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-semibold text-slate-700 transition hover:border-blue-300 hover:text-blue-700 disabled:opacity-50"
+            onClick={() => setShowEvidence((prev) => !prev)}
+            className="inline-flex h-7 items-center gap-1 rounded-md px-1.5 text-xs font-medium text-[#575652] transition hover:bg-[#F1F1EE] hover:text-[#141413]"
           >
-            <Eye className="h-3.5 w-3.5" />
-            Inspect
+            {showEvidence ? (
+              <ChevronDown className="h-3.5 w-3.5" strokeWidth={1.75} />
+            ) : (
+              <ChevronRight className="h-3.5 w-3.5" strokeWidth={1.75} />
+            )}
+            3-Agent Evidence
+            {conflicts.length > 0 && (
+              <span className="num-tabular ml-0.5 font-mono text-[11px] text-amber-700">
+                ({conflicts.length} cap{conflicts.length === 1 ? "" : "s"})
+              </span>
+            )}
           </button>
-          <button
-            type="button"
-            disabled={isBusy}
-            onClick={() => onExcludeCreator(allocation.display_handle)}
-            className="inline-flex items-center gap-1.5 rounded-lg border border-rose-200 bg-rose-50/50 px-2.5 py-1.5 text-xs font-semibold text-rose-700 transition hover:bg-rose-100 disabled:opacity-50"
-          >
-            <Ban className="h-3.5 w-3.5" />
-            Exclude
-          </button>
+
+          <div className="flex items-center gap-1">
+            <button
+              type="button"
+              disabled={isBusy}
+              onClick={() => onInspectCreator(allocation.display_handle)}
+              className="inline-flex h-7 items-center gap-1 rounded-md px-2 text-xs font-medium text-[#575652] transition hover:bg-[#F1F1EE] hover:text-[#141413] disabled:opacity-50"
+            >
+              Inspect
+              <ArrowUpRight className="h-3.5 w-3.5" strokeWidth={1.75} />
+            </button>
+            <button
+              type="button"
+              disabled={isBusy}
+              onClick={() => onExcludeCreator(allocation.display_handle)}
+              className="inline-flex h-7 items-center gap-1 rounded-md px-2 text-xs font-medium text-[#575652] transition hover:bg-rose-50 hover:text-rose-700 disabled:opacity-50"
+            >
+              <X className="h-3.5 w-3.5" strokeWidth={1.75} />
+              Remove
+            </button>
+          </div>
         </div>
       </div>
 
-      {showDetails && (
-        <div className="mt-2.5 space-y-2 rounded-xl bg-slate-50 p-3 text-xs text-slate-600">
-          <p>
-            <strong className="text-slate-800">Trend Rationale:</strong>{" "}
-            {trend.rationale}
-          </p>
-          <div>
-            <strong className="text-slate-800">Verification Checks:</strong>
-            <ul className="mt-0.5 list-disc pl-5">
-              {auditor.verification_notes.map((note) => (
-                <li key={note}>{note}</li>
-              ))}
-            </ul>
-          </div>
-          {auditor.style_tags.length > 0 && (
-            <div className="flex flex-wrap items-center gap-1.5 pt-0.5">
-              <strong className="text-slate-800">Style Tags:</strong>
-              {auditor.style_tags.map((tag) => (
-                <span
-                  key={tag}
-                  className="rounded-md bg-white px-2 py-0.5 text-[11px] font-medium text-slate-600 ring-1 ring-slate-200"
-                >
-                  {tag.replaceAll("_", " ")}
+      {/* Collapsible 3-Agent Telemetry & Conflict Policy Breakdown */}
+      {showEvidence && (
+        <div className="border-t border-[#E5E5E0] bg-[#F7F7F5]/70">
+          <div className="grid grid-cols-1 divide-y divide-[#E5E5E0] md:grid-cols-3 md:divide-x md:divide-y-0">
+            {/* Agent 1: Trend Scout */}
+            <div className="p-4">
+              <div className="text-[11px] font-semibold uppercase tracking-wider text-[#575652]">
+                Trend Scout
+              </div>
+              <div className="mt-1 text-xs font-medium text-[#141413]">
+                {trend_signal.topic_label}
+              </div>
+              <p className="mt-1 text-xs leading-relaxed text-[#575652]">
+                {trend_signal.rationale}
+              </p>
+              <div className="num-tabular mt-2 font-mono text-[11px] text-[#8A8882]">
+                Multiplier: {trend_signal.trend_multiplier.toFixed(2)}x
+              </div>
+            </div>
+
+            {/* Agent 2: Influencer Intel */}
+            <div className="p-4">
+              <div className="text-[11px] font-semibold uppercase tracking-wider text-[#575652]">
+                Influencer Intel (CQR)
+              </div>
+              <div className="num-tabular mt-1 font-mono text-xs font-medium text-[#141413]">
+                1-post med: {formatViewsCompact(intel_signal.pred_views_med)}
+              </div>
+              <p className="mt-1 text-xs leading-relaxed text-[#575652]">
+                Usual pre-T0 median:{" "}
+                <span className="num-tabular font-mono text-[#141413]">
+                  {formatViewsCompact(intel_signal.baseline_median_views)}
+                </span>{" "}
+                &middot; Width ratio:{" "}
+                <span className="num-tabular font-mono text-[#141413]">
+                  {intel_signal.interval_width_ratio.toFixed(1)}x
                 </span>
+              </p>
+              <div className="num-tabular mt-2 font-mono text-[11px] text-[#8A8882]">
+                Samples: {intel_signal.topic_sample_count} topic /{" "}
+                {intel_signal.format_sample_count} format
+              </div>
+            </div>
+
+            {/* Agent 3: Campaign Auditor */}
+            <div className="p-4">
+              <div className="text-[11px] font-semibold uppercase tracking-wider text-[#575652]">
+                Campaign Auditor
+              </div>
+              <div className="mt-1 text-xs font-medium text-[#141413]">
+                {auditor_signal.audit_status} &middot;{" "}
+                {auditor_signal.brand_safety_status}
+              </div>
+              <p className="mt-1 text-xs leading-relaxed text-[#575652]">
+                {auditor_signal.verification_notes[0] ??
+                  "Engagement consistency aligns with niche peer distribution."}
+              </p>
+              <div className="num-tabular mt-2 font-mono text-[11px] text-[#8A8882]">
+                Trust {auditor_signal.trust_score.toFixed(0)}/100 &middot;
+                Haircut {auditor_signal.audit_haircut.toFixed(2)}x
+              </div>
+            </div>
+          </div>
+
+          {conflicts.length > 0 && (
+            <div className="space-y-2 border-t border-[#E5E5E0] px-4 py-3">
+              <div className="text-[11px] font-semibold uppercase tracking-wider text-amber-800">
+                Conflict Resolution Details
+              </div>
+              {conflicts.map((conflict, idx) => (
+                <div
+                  key={`${conflict.conflict_type}-${idx}`}
+                  className="text-xs leading-relaxed text-[#575652]"
+                >
+                  <span className="font-medium text-[#141413]">
+                    {conflict.agents_involved.join(" vs. ")}:
+                  </span>{" "}
+                  {conflict.summary}{" "}
+                  <span className="text-[#141413]">
+                    Policy: {conflict.resolution_policy}
+                  </span>{" "}
+                  ({conflict.impact_note})
+                </div>
               ))}
             </div>
           )}
