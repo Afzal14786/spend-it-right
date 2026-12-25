@@ -1,21 +1,13 @@
 /**
  * Module Purpose:
- *   Root Next.js App Router layout defining typography, SEO metadata, and
- *   base light-mode surface classes for the Spend It Right decision workspace.
+ *   Root Next.js App Router layout configuring typography, SEO metadata,
+ *   custom SVG favicon, and the Warm Paper + Deep Ink editorial surface.
  *
  * Layer:
- *   Frontend App Router — Root Layout
- *
- * Inputs & Outputs:
- *   Inputs: Active route children rendered inside <body>.
- *   Outputs: HTML document shell with Geist fonts and Tailwind base styles.
- *
- * Key Design Decisions / Guardrails:
- *   1. Clean High-Contrast Workspace: Uses a calm slate-50 canvas so reach
- *      intervals, conflict alerts, and KPI cards remain instantly scannable.
+ *   Frontend App Router — Root Layout (UI Enhancement Pass 1)
  */
 
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
@@ -30,7 +22,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Spend It Right — AI Creator Campaign Budget Co-Pilot",
+  title: "Spend It Right — Creator Campaign Budget Co-Pilot",
   description:
     "Multi-agent ML creator campaign planner combining Trend Scout, calibrated 80% CQR Influencer Intel, Campaign Auditor, and HiGHS MILP budget optimization.",
   icons: {
@@ -44,7 +36,13 @@ export const metadata: Metadata = {
   },
 };
 
-/** Root layout wrapping every page in the Spend It Right frontend. */
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#F7F7F5",
+};
+
+/** Root layout wrapping every route in the Spend It Right frontend. */
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -53,7 +51,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} min-h-screen bg-slate-50 text-slate-900 antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} min-h-screen bg-[#F7F7F5] text-[#141413] antialiased selection:bg-teal-100 selection:text-[#141413]`}
       >
         {children}
       </body>
