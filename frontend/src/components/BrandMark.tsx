@@ -4,7 +4,7 @@
  *   so the top navigation uses a clean custom mark instead of generic AI icons.
  *
  * Layer:
- *   Frontend UI Component — Brand Identity (UI Enhancement Pass 1)
+ *   Frontend UI Component — Brand Identity
  */
 
 export interface BrandMarkProps {
