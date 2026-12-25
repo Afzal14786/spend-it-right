@@ -1,26 +1,53 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-canvas: #f7f7f5;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f1f1ee;
+  --border-subtle: #e5e5e0;
+  --border-strong: #d4d4cd;
+  --ink-primary: #141413;
+  --ink-secondary: #575652;
+  --ink-muted: #8a8882;
+  --accent-teal: #0f766e;
+  --accent-teal-soft: #f0fdfa;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  overflow-x: hidden;
+}
+
+/* Enforce aligned financial numerals across INR amounts, CPVs, and reach ranges */
+.num-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Clean, restrained keyboard focus ring matching the Deep Teal accent */
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--accent-teal);
+  outline-offset: 2px;
+}
+
+/* Subtle custom scrollbars for docked panels and tables */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #d4d4cd transparent;
 }
